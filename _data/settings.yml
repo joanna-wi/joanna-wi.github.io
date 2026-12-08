@@ -4,7 +4,7 @@ disqus:
   disqus_shortname: 'millennial-3'
 
 # If you are not using Google Analytics, please change 'google-ID' to an empty string
-google-ID: 'G-PYQ6D95XBN'
+google-ID: ''
 
 menu:
 - {name: 'Projects',  url: '#projects'}
