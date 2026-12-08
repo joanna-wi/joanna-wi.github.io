@@ -1,17 +1,1 @@
-{% if site.data.settings.google-ID != '' %}
-<script>
-  (function () {
-    try {
-      if (location.search.indexOf('notrack') > -1) localStorage.setItem('notrack', '1');
-      if (localStorage.getItem('notrack') === '1') return;
-    } catch (e) {}
-    var s = document.createElement('script');
-    s.async = true;
-    s.src = 'https://www.googletagmanager.com/gtm.js?id={{ site.data.settings.google-ID }}';
-    document.head.appendChild(s);
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-  })();
-</script>
-{% endif %}
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9941ade5365a4d9894ab701d05467f9a"}'></script><!-- End Cloudflare Web Analytics -->
