@@ -1,1 +1,15 @@
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9941ade5365a4d9894ab701d05467f9a"}'></script><!-- End Cloudflare Web Analytics -->
+<!-- Cloudflare Web Analytics (skipped on browsers flagged via ?notrack) -->
+<script>
+  (function () {
+    try {
+      if (location.search.indexOf('notrack') > -1) localStorage.setItem('notrack', '1');
+      if (localStorage.getItem('notrack') === '1') return;
+    } catch (e) {}
+    var s = document.createElement('script');
+    s.type = 'module';
+    s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    s.setAttribute('data-cf-beacon', '{"token": "9941ade5365a4d9894ab701d05467f9a"}');
+    document.head.appendChild(s);
+  })();
+</script>
+<!-- End Cloudflare Web Analytics -->
