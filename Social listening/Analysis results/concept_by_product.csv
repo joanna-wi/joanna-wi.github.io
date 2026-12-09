@@ -1,0 +1,183 @@
+Brand,Official product name,concept,negative_%,neutral_%,positive_%,n_items,mean_score,net_pp,n_corrected
+CeraVe,Resurfacing Retinol Serum,authenticity,100.0,0.0,0.0,1,-0.54,-100.0,0
+CeraVe,Resurfacing Retinol Serum,efficacy,9.7,6.5,83.9,31,0.592,74.2,3
+CeraVe,Resurfacing Retinol Serum,hydration,0.0,0.0,100.0,4,0.729,100.0,0
+CeraVe,Resurfacing Retinol Serum,irritation,27.3,9.1,63.6,22,0.202,36.3,3
+CeraVe,Resurfacing Retinol Serum,packaging,23.1,0.0,76.9,13,0.267,53.8,5
+CeraVe,Resurfacing Retinol Serum,price_value,33.3,16.7,50.0,6,0.191,16.7,1
+CeraVe,Resurfacing Retinol Serum,scent,25.0,0.0,75.0,8,0.276,50.0,2
+CeraVe,Resurfacing Retinol Serum,texture_feel,0.0,0.0,100.0,10,0.528,100.0,1
+CeraVe,Skin Renewing Day Cream,efficacy,23.5,0.0,76.5,17,0.425,53.0,1
+CeraVe,Skin Renewing Day Cream,hydration,16.7,5.6,77.8,18,0.475,61.1,0
+CeraVe,Skin Renewing Day Cream,irritation,66.7,0.0,33.3,15,-0.312,-33.4,2
+CeraVe,Skin Renewing Day Cream,packaging,66.7,0.0,33.3,3,-0.32,-33.4,2
+CeraVe,Skin Renewing Day Cream,price_value,66.7,0.0,33.3,3,-0.192,-33.4,1
+CeraVe,Skin Renewing Day Cream,scent,0.0,0.0,100.0,4,0.458,100.0,1
+CeraVe,Skin Renewing Day Cream,texture_feel,33.3,8.3,58.3,24,0.13,25.0,4
+CeraVe,Skin Renewing Retinol Serum,efficacy,16.7,10.0,73.3,30,0.475,56.6,2
+CeraVe,Skin Renewing Retinol Serum,formula_change,100.0,0.0,0.0,1,-0.5,-100.0,1
+CeraVe,Skin Renewing Retinol Serum,hydration,16.7,16.7,66.7,6,0.374,50.0,0
+CeraVe,Skin Renewing Retinol Serum,irritation,12.5,12.5,75.0,16,0.262,62.5,3
+CeraVe,Skin Renewing Retinol Serum,packaging,25.0,12.5,62.5,8,0.298,37.5,1
+CeraVe,Skin Renewing Retinol Serum,price_value,0.0,11.1,88.9,9,0.706,88.9,2
+CeraVe,Skin Renewing Retinol Serum,scent,20.0,0.0,80.0,10,0.315,60.0,1
+CeraVe,Skin Renewing Retinol Serum,texture_feel,6.7,13.3,80.0,15,0.384,73.3,2
+La Roche-Posay,Redermic R Retinol Cream,authenticity,100.0,0.0,0.0,1,-0.932,-100.0,0
+La Roche-Posay,Redermic R Retinol Cream,efficacy,20.8,0.0,79.2,24,0.478,58.4,1
+La Roche-Posay,Redermic R Retinol Cream,formula_change,100.0,0.0,0.0,1,-0.5,-100.0,1
+La Roche-Posay,Redermic R Retinol Cream,hydration,0.0,25.0,75.0,8,0.547,75.0,0
+La Roche-Posay,Redermic R Retinol Cream,irritation,14.3,0.0,85.7,21,0.455,71.4,1
+La Roche-Posay,Redermic R Retinol Cream,packaging,25.0,0.0,75.0,4,0.409,50.0,1
+La Roche-Posay,Redermic R Retinol Cream,price_value,0.0,33.3,66.7,3,0.534,66.7,0
+La Roche-Posay,Redermic R Retinol Cream,scent,0.0,0.0,100.0,5,0.581,100.0,0
+La Roche-Posay,Redermic R Retinol Cream,texture_feel,0.0,0.0,100.0,11,0.42,100.0,2
+La Roche-Posay,Retinol B3 Pure Retinol Serum,authenticity,100.0,0.0,0.0,1,-0.9,-100.0,1
+La Roche-Posay,Retinol B3 Pure Retinol Serum,efficacy,11.1,3.7,85.2,27,0.592,74.1,3
+La Roche-Posay,Retinol B3 Pure Retinol Serum,formula_change,0.0,100.0,0.0,1,-0.057,0.0,0
+La Roche-Posay,Retinol B3 Pure Retinol Serum,hydration,0.0,0.0,100.0,10,0.681,100.0,0
+La Roche-Posay,Retinol B3 Pure Retinol Serum,irritation,0.0,6.2,93.8,16,0.539,93.8,4
+La Roche-Posay,Retinol B3 Pure Retinol Serum,packaging,33.3,0.0,66.7,3,0.205,33.4,1
+La Roche-Posay,Retinol B3 Pure Retinol Serum,price_value,33.3,11.1,55.6,9,0.297,22.3,0
+La Roche-Posay,Retinol B3 Pure Retinol Serum,scent,16.7,0.0,83.3,6,0.495,66.6,0
+La Roche-Posay,Retinol B3 Pure Retinol Serum,texture_feel,0.0,0.0,100.0,9,0.503,100.0,1
+Olay,Regenerist Retinol Starter Lotion,efficacy,4.2,0.0,95.8,24,0.691,91.6,3
+Olay,Regenerist Retinol Starter Lotion,hydration,0.0,10.0,90.0,10,0.603,90.0,0
+Olay,Regenerist Retinol Starter Lotion,irritation,6.2,6.2,87.5,16,0.421,81.3,2
+Olay,Regenerist Retinol Starter Lotion,packaging,0.0,0.0,100.0,3,0.746,100.0,1
+Olay,Regenerist Retinol Starter Lotion,price_value,16.7,0.0,83.3,6,0.512,66.6,1
+Olay,Regenerist Retinol Starter Lotion,scent,0.0,0.0,100.0,7,0.389,100.0,0
+Olay,Regenerist Retinol Starter Lotion,texture_feel,5.6,0.0,94.4,18,0.455,88.8,1
+Olay,Regenerist Retinol24 MAX Night Moisturizer,authenticity,100.0,0.0,0.0,1,-0.343,-100.0,0
+Olay,Regenerist Retinol24 MAX Night Moisturizer,efficacy,7.1,0.0,92.9,28,0.655,85.8,5
+Olay,Regenerist Retinol24 MAX Night Moisturizer,hydration,10.0,0.0,90.0,10,0.609,80.0,1
+Olay,Regenerist Retinol24 MAX Night Moisturizer,irritation,50.0,16.7,33.3,12,-0.276,-16.7,2
+Olay,Regenerist Retinol24 MAX Night Moisturizer,packaging,0.0,0.0,100.0,1,0.33,100.0,0
+Olay,Regenerist Retinol24 MAX Night Moisturizer,price_value,50.0,0.0,50.0,2,0.111,0.0,0
+Olay,Regenerist Retinol24 MAX Night Moisturizer,scent,0.0,0.0,100.0,5,0.535,100.0,0
+Olay,Regenerist Retinol24 MAX Night Moisturizer,texture_feel,7.7,0.0,92.3,13,0.545,84.6,3
+Olay,Regenerist Retinol24 Night Moisturizer,efficacy,6.1,3.0,90.9,33,0.626,84.8,3
+Olay,Regenerist Retinol24 Night Moisturizer,formula_change,0.0,0.0,100.0,2,0.956,100.0,0
+Olay,Regenerist Retinol24 Night Moisturizer,hydration,0.0,4.5,95.5,22,0.706,95.5,1
+Olay,Regenerist Retinol24 Night Moisturizer,irritation,66.7,4.8,28.6,21,-0.305,-38.1,2
+Olay,Regenerist Retinol24 Night Moisturizer,packaging,25.0,25.0,50.0,4,0.212,25.0,1
+Olay,Regenerist Retinol24 Night Moisturizer,price_value,16.7,0.0,83.3,6,0.554,66.6,1
+Olay,Regenerist Retinol24 Night Moisturizer,scent,0.0,0.0,100.0,9,0.496,100.0,0
+Olay,Regenerist Retinol24 Night Moisturizer,texture_feel,5.9,0.0,94.1,17,0.391,88.2,1
+Olay,Retinol24 MAX Night Smoothing Serum,authenticity,100.0,0.0,0.0,3,-0.682,-100.0,1
+Olay,Retinol24 MAX Night Smoothing Serum,efficacy,0.0,11.1,88.9,9,0.725,88.9,1
+Olay,Retinol24 MAX Night Smoothing Serum,hydration,0.0,0.0,100.0,3,0.674,100.0,0
+Olay,Retinol24 MAX Night Smoothing Serum,irritation,0.0,0.0,100.0,1,0.006,100.0,0
+Olay,Retinol24 MAX Night Smoothing Serum,packaging,66.7,0.0,33.3,3,-0.172,-33.4,1
+Olay,Retinol24 MAX Night Smoothing Serum,price_value,33.3,0.0,66.7,3,0.38,33.4,0
+Olay,Retinol24 MAX Night Smoothing Serum,scent,0.0,0.0,100.0,1,0.206,100.0,0
+Olay,Retinol24 MAX Night Smoothing Serum,texture_feel,0.0,0.0,100.0,3,0.329,100.0,1
+RoC,Derm Correxion Contour Cream,authenticity,100.0,0.0,0.0,1,-0.5,-100.0,1
+RoC,Derm Correxion Contour Cream,efficacy,25.0,6.2,68.8,16,0.353,43.8,3
+RoC,Derm Correxion Contour Cream,hydration,0.0,0.0,100.0,3,0.645,100.0,2
+RoC,Derm Correxion Contour Cream,irritation,60.0,0.0,40.0,5,-0.331,-20.0,1
+RoC,Derm Correxion Contour Cream,packaging,0.0,50.0,50.0,4,0.494,50.0,1
+RoC,Derm Correxion Contour Cream,price_value,0.0,0.0,100.0,3,0.61,100.0,1
+RoC,Derm Correxion Contour Cream,scent,0.0,0.0,100.0,1,0.414,100.0,0
+RoC,Derm Correxion Contour Cream,texture_feel,0.0,0.0,100.0,5,0.403,100.0,2
+RoC,Derm Correxion Fill + Treat Serum,efficacy,28.1,12.5,59.4,32,0.25,31.3,4
+RoC,Derm Correxion Fill + Treat Serum,hydration,0.0,50.0,50.0,6,0.208,50.0,1
+RoC,Derm Correxion Fill + Treat Serum,irritation,50.0,0.0,50.0,2,0.147,0.0,2
+RoC,Derm Correxion Fill + Treat Serum,packaging,33.3,66.7,0.0,3,-0.147,-33.3,0
+RoC,Derm Correxion Fill + Treat Serum,price_value,25.0,0.0,75.0,4,0.204,50.0,0
+RoC,Derm Correxion Fill + Treat Serum,scent,0.0,0.0,100.0,2,0.275,100.0,0
+RoC,Derm Correxion Fill + Treat Serum,texture_feel,0.0,0.0,100.0,4,0.3,100.0,0
+RoC,Derm Correxion Firming Serum Stick,efficacy,18.9,2.7,78.4,37,0.45,59.5,6
+RoC,Derm Correxion Firming Serum Stick,formula_change,0.0,25.0,75.0,4,0.564,75.0,1
+RoC,Derm Correxion Firming Serum Stick,hydration,0.0,0.0,100.0,4,0.735,100.0,0
+RoC,Derm Correxion Firming Serum Stick,irritation,75.0,0.0,25.0,8,-0.355,-50.0,1
+RoC,Derm Correxion Firming Serum Stick,packaging,7.1,28.6,64.3,14,0.484,57.2,1
+RoC,Derm Correxion Firming Serum Stick,price_value,66.7,0.0,33.3,3,-0.21,-33.4,0
+RoC,Derm Correxion Firming Serum Stick,scent,0.0,0.0,100.0,2,0.533,100.0,0
+RoC,Derm Correxion Firming Serum Stick,texture_feel,20.0,0.0,80.0,10,0.354,60.0,1
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,efficacy,0.0,11.1,88.9,9,0.589,88.9,1
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,hydration,20.0,10.0,70.0,10,0.423,50.0,0
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,irritation,80.0,0.0,20.0,5,-0.51,-60.0,1
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,packaging,100.0,0.0,0.0,1,-0.534,-100.0,0
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,scent,0.0,0.0,100.0,1,0.955,100.0,0
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,texture_feel,0.0,0.0,100.0,6,0.411,100.0,3
+RoC,Retinol Correxion Deep Wrinkle Filler,efficacy,57.1,7.1,35.7,14,-0.184,-21.4,4
+RoC,Retinol Correxion Deep Wrinkle Filler,hydration,0.0,0.0,100.0,2,0.598,100.0,1
+RoC,Retinol Correxion Deep Wrinkle Filler,irritation,100.0,0.0,0.0,2,-0.546,-100.0,1
+RoC,Retinol Correxion Deep Wrinkle Filler,packaging,100.0,0.0,0.0,1,-0.732,-100.0,0
+RoC,Retinol Correxion Deep Wrinkle Filler,price_value,50.0,0.0,50.0,4,0.115,0.0,1
+RoC,Retinol Correxion Deep Wrinkle Filler,scent,50.0,0.0,50.0,2,0.087,0.0,0
+RoC,Retinol Correxion Deep Wrinkle Filler,texture_feel,100.0,0.0,0.0,1,-0.5,-100.0,1
+RoC,Retinol Correxion Deep Wrinkle Night Cream,authenticity,100.0,0.0,0.0,3,-0.857,-100.0,1
+RoC,Retinol Correxion Deep Wrinkle Night Cream,efficacy,20.0,8.0,72.0,25,0.371,52.0,7
+RoC,Retinol Correxion Deep Wrinkle Night Cream,hydration,0.0,14.3,85.7,7,0.487,85.7,1
+RoC,Retinol Correxion Deep Wrinkle Night Cream,irritation,33.3,0.0,66.7,3,0.068,33.4,1
+RoC,Retinol Correxion Deep Wrinkle Night Cream,price_value,100.0,0.0,0.0,2,-0.589,-100.0,1
+RoC,Retinol Correxion Deep Wrinkle Night Cream,scent,83.3,0.0,16.7,6,-0.549,-66.6,1
+RoC,Retinol Correxion Deep Wrinkle Night Cream,texture_feel,0.0,0.0,100.0,5,0.505,100.0,2
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,authenticity,100.0,0.0,0.0,1,-0.932,-100.0,0
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,efficacy,14.3,0.0,85.7,28,0.558,71.4,4
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,formula_change,100.0,0.0,0.0,1,-0.932,-100.0,0
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,hydration,0.0,0.0,100.0,15,0.789,100.0,1
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,irritation,25.0,12.5,62.5,8,0.286,37.5,3
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,price_value,33.3,0.0,66.7,3,0.395,33.4,0
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,scent,42.9,0.0,57.1,7,0.0,14.2,0
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,texture_feel,33.3,0.0,66.7,12,0.167,33.4,2
+RoC,Retinol Correxion Deep Wrinkle Serum,efficacy,28.6,7.1,64.3,14,0.283,35.7,3
+RoC,Retinol Correxion Deep Wrinkle Serum,formula_change,88.9,11.1,0.0,9,-0.571,-88.9,3
+RoC,Retinol Correxion Deep Wrinkle Serum,hydration,0.0,0.0,100.0,3,0.561,100.0,0
+RoC,Retinol Correxion Deep Wrinkle Serum,irritation,63.6,0.0,36.4,11,-0.479,-27.2,1
+RoC,Retinol Correxion Deep Wrinkle Serum,packaging,60.0,20.0,20.0,5,-0.096,-40.0,1
+RoC,Retinol Correxion Deep Wrinkle Serum,price_value,0.0,0.0,100.0,1,0.761,100.0,0
+RoC,Retinol Correxion Deep Wrinkle Serum,scent,80.0,0.0,20.0,10,-0.516,-60.0,1
+RoC,Retinol Correxion Deep Wrinkle Serum,texture_feel,50.0,0.0,50.0,6,-0.052,0.0,1
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,efficacy,14.3,0.0,85.7,14,0.603,71.4,5
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,formula_change,100.0,0.0,0.0,1,-0.5,-100.0,1
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,hydration,0.0,0.0,100.0,5,0.474,100.0,1
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,irritation,62.5,0.0,37.5,8,-0.234,-25.0,1
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,packaging,100.0,0.0,0.0,1,-0.9,-100.0,1
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,price_value,60.0,0.0,40.0,5,0.156,-20.0,2
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,scent,100.0,0.0,0.0,3,-0.807,-100.0,0
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,texture_feel,0.0,0.0,100.0,5,0.275,100.0,2
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,authenticity,100.0,0.0,0.0,1,-0.679,-100.0,0
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,efficacy,8.7,4.3,87.0,23,0.562,78.3,4
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,hydration,0.0,20.0,80.0,5,0.7,80.0,0
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,irritation,50.0,0.0,50.0,4,-0.176,0.0,0
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,packaging,8.3,25.0,66.7,12,0.331,58.4,4
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,price_value,0.0,0.0,100.0,4,0.898,100.0,1
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,scent,0.0,0.0,100.0,1,0.91,100.0,0
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,texture_feel,0.0,0.0,100.0,5,0.547,100.0,3
+RoC,Retinol Correxion Line Smoothing Triple Serum,efficacy,10.7,7.1,82.1,28,0.494,71.4,2
+RoC,Retinol Correxion Line Smoothing Triple Serum,hydration,10.0,10.0,80.0,10,0.404,70.0,0
+RoC,Retinol Correxion Line Smoothing Triple Serum,irritation,50.0,0.0,50.0,8,-0.133,0.0,1
+RoC,Retinol Correxion Line Smoothing Triple Serum,packaging,14.3,0.0,85.7,7,0.481,71.4,1
+RoC,Retinol Correxion Line Smoothing Triple Serum,price_value,0.0,33.3,66.7,3,0.388,66.7,0
+RoC,Retinol Correxion Line Smoothing Triple Serum,scent,0.0,0.0,100.0,1,0.859,100.0,0
+RoC,Retinol Correxion Line Smoothing Triple Serum,texture_feel,0.0,0.0,100.0,13,0.53,100.0,0
+The Ordinary,Retinol 0.2% in Squalane,efficacy,0.0,0.0,100.0,9,0.646,100.0,3
+The Ordinary,Retinol 0.2% in Squalane,hydration,0.0,0.0,100.0,2,0.654,100.0,0
+The Ordinary,Retinol 0.2% in Squalane,irritation,28.6,0.0,71.4,7,0.189,42.8,0
+The Ordinary,Retinol 0.2% in Squalane,price_value,50.0,50.0,0.0,2,-0.097,-50.0,0
+The Ordinary,Retinol 0.2% in Squalane,texture_feel,100.0,0.0,0.0,3,-0.701,-100.0,1
+The Ordinary,Retinol 0.3% Emulsion,efficacy,0.0,16.7,83.3,18,0.543,83.3,1
+The Ordinary,Retinol 0.3% Emulsion,formula_change,0.0,0.0,100.0,1,0.651,100.0,0
+The Ordinary,Retinol 0.3% Emulsion,hydration,0.0,20.0,80.0,10,0.359,80.0,0
+The Ordinary,Retinol 0.3% Emulsion,irritation,5.9,17.6,76.5,17,0.374,70.6,3
+The Ordinary,Retinol 0.3% Emulsion,packaging,50.0,0.0,50.0,2,0.151,0.0,0
+The Ordinary,Retinol 0.3% Emulsion,price_value,0.0,8.3,91.7,12,0.651,91.7,1
+The Ordinary,Retinol 0.3% Emulsion,scent,0.0,25.0,75.0,4,0.322,75.0,0
+The Ordinary,Retinol 0.3% Emulsion,texture_feel,0.0,0.0,100.0,10,0.403,100.0,2
+The Ordinary,Retinol 0.5% in Squalane,efficacy,15.8,0.0,84.2,19,0.507,68.4,4
+The Ordinary,Retinol 0.5% in Squalane,hydration,0.0,9.1,90.9,11,0.604,90.9,3
+The Ordinary,Retinol 0.5% in Squalane,irritation,33.3,16.7,50.0,6,-0.045,16.7,2
+The Ordinary,Retinol 0.5% in Squalane,packaging,50.0,50.0,0.0,2,-0.247,-50.0,0
+The Ordinary,Retinol 0.5% in Squalane,price_value,0.0,0.0,100.0,7,0.826,100.0,1
+The Ordinary,Retinol 0.5% in Squalane,scent,75.0,0.0,25.0,4,-0.432,-50.0,0
+The Ordinary,Retinol 0.5% in Squalane,texture_feel,50.0,25.0,25.0,4,-0.311,-25.0,0
+The Ordinary,Retinol 1% in Squalane,authenticity,100.0,0.0,0.0,2,-0.897,-100.0,0
+The Ordinary,Retinol 1% in Squalane,efficacy,5.3,5.3,89.5,19,0.646,84.2,4
+The Ordinary,Retinol 1% in Squalane,hydration,0.0,0.0,100.0,3,0.525,100.0,1
+The Ordinary,Retinol 1% in Squalane,irritation,62.5,0.0,37.5,16,-0.226,-25.0,0
+The Ordinary,Retinol 1% in Squalane,packaging,50.0,0.0,50.0,4,0.058,0.0,1
+The Ordinary,Retinol 1% in Squalane,price_value,25.0,12.5,62.5,8,0.212,37.5,2
+The Ordinary,Retinol 1% in Squalane,scent,100.0,0.0,0.0,3,-0.713,-100.0,0
+The Ordinary,Retinol 1% in Squalane,texture_feel,83.3,0.0,16.7,12,-0.519,-66.6,0

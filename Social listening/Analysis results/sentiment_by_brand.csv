@@ -1,0 +1,6 @@
+Brand,negative_%,neutral_%,positive_%,n,mean_score,net_sentiment_pp,n_items_with_corrections
+CeraVe,21.0,6.4,72.6,157,0.383,51.6,41
+La Roche-Posay,11.5,5.7,82.8,87,0.543,71.3,14
+Olay,15.8,6.2,77.9,240,0.481,62.1,39
+RoC,22.8,5.1,72.2,492,0.398,49.4,116
+The Ordinary,22.6,4.4,73.0,137,0.37,50.4,33

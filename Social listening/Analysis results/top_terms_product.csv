@@ -1,0 +1,1200 @@
+Brand,Official product name,level,subset,kind,rank,term,n_items,pct_items
+CeraVe,Resurfacing Retinol Serum,product,all,word,1,good,13,19.4
+CeraVe,Resurfacing Retinol Serum,product,all,word,2,great,9,13.4
+CeraVe,Resurfacing Retinol Serum,product,all,word,3,texture,8,11.9
+CeraVe,Resurfacing Retinol Serum,product,all,word,4,resurfacing,7,10.4
+CeraVe,Resurfacing Retinol Serum,product,all,word,5,acne,7,10.4
+CeraVe,Resurfacing Retinol Serum,product,all,word,6,loves,6,9.0
+CeraVe,Resurfacing Retinol Serum,product,all,word,7,uses,6,9.0
+CeraVe,Resurfacing Retinol Serum,product,all,word,8,marks,6,9.0
+CeraVe,Resurfacing Retinol Serum,product,all,word,9,bottle,6,9.0
+CeraVe,Resurfacing Retinol Serum,product,all,word,10,weeks,6,9.0
+CeraVe,Resurfacing Retinol Serum,product,all,word,11,starting,5,7.5
+CeraVe,Resurfacing Retinol Serum,product,all,word,12,works,5,7.5
+CeraVe,Resurfacing Retinol Serum,product,all,word,13,smoother,5,7.5
+CeraVe,Resurfacing Retinol Serum,product,all,word,14,love,5,7.5
+CeraVe,Resurfacing Retinol Serum,product,all,word,15,likes,5,7.5
+CeraVe,Resurfacing Retinol Serum,product,all,phrase,1,acne marks,3,4.5
+CeraVe,Resurfacing Retinol Serum,product,all,phrase,2,uneven tone,2,3.0
+CeraVe,Resurfacing Retinol Serum,product,all,phrase,3,uses resurfacing,2,3.0
+CeraVe,Resurfacing Retinol Serum,product,all,phrase,4,times week,2,3.0
+CeraVe,Resurfacing Retinol Serum,product,all,phrase,5,purple renewing,2,3.0
+CeraVe,Resurfacing Retinol Serum,product,all,phrase,6,practical packaging,2,3.0
+CeraVe,Resurfacing Retinol Serum,product,all,phrase,7,twice weekly,2,3.0
+CeraVe,Resurfacing Retinol Serum,product,all,phrase,8,post-acne marks,2,3.0
+CeraVe,Resurfacing Retinol Serum,product,all,phrase,9,likes ceramides,2,3.0
+CeraVe,Resurfacing Retinol Serum,product,all,phrase,10,good good,2,3.0
+CeraVe,Resurfacing Retinol Serum,product,all,phrase,11,highly recommend,2,3.0
+CeraVe,Resurfacing Retinol Serum,product,all,phrase,12,finished bottle,2,3.0
+CeraVe,Resurfacing Retinol Serum,product,all,phrase,13,dark spots,2,3.0
+CeraVe,Resurfacing Retinol Serum,product,all,phrase,14,bought recommendation,2,3.0
+CeraVe,Resurfacing Retinol Serum,product,all,phrase,15,bottle lasts,2,3.0
+CeraVe,Resurfacing Retinol Serum,product,positive,word,1,good,12,23.1
+CeraVe,Resurfacing Retinol Serum,product,positive,word,2,texture,7,13.5
+CeraVe,Resurfacing Retinol Serum,product,positive,word,3,great,7,13.5
+CeraVe,Resurfacing Retinol Serum,product,positive,word,4,loves,6,11.5
+CeraVe,Resurfacing Retinol Serum,product,positive,word,5,resurfacing,6,11.5
+CeraVe,Resurfacing Retinol Serum,product,positive,word,6,uses,6,11.5
+CeraVe,Resurfacing Retinol Serum,product,positive,word,7,bottle,6,11.5
+CeraVe,Resurfacing Retinol Serum,product,positive,word,8,smoother,5,9.6
+CeraVe,Resurfacing Retinol Serum,product,positive,word,9,starting,5,9.6
+CeraVe,Resurfacing Retinol Serum,product,positive,word,10,acne,5,9.6
+CeraVe,Resurfacing Retinol Serum,product,positive,word,11,love,5,9.6
+CeraVe,Resurfacing Retinol Serum,product,positive,word,12,months,5,9.6
+CeraVe,Resurfacing Retinol Serum,product,positive,word,13,likes,5,9.6
+CeraVe,Resurfacing Retinol Serum,product,positive,word,14,packaging,4,7.7
+CeraVe,Resurfacing Retinol Serum,product,positive,word,15,highly,4,7.7
+CeraVe,Resurfacing Retinol Serum,product,positive,phrase,1,uses resurfacing,2,3.8
+CeraVe,Resurfacing Retinol Serum,product,positive,phrase,2,uneven tone,2,3.8
+CeraVe,Resurfacing Retinol Serum,product,positive,phrase,3,times week,2,3.8
+CeraVe,Resurfacing Retinol Serum,product,positive,phrase,4,practical packaging,2,3.8
+CeraVe,Resurfacing Retinol Serum,product,positive,phrase,5,post-acne marks,2,3.8
+CeraVe,Resurfacing Retinol Serum,product,positive,phrase,6,likes ceramides,2,3.8
+CeraVe,Resurfacing Retinol Serum,product,positive,phrase,7,highly recommend,2,3.8
+CeraVe,Resurfacing Retinol Serum,product,positive,phrase,8,good good,2,3.8
+CeraVe,Resurfacing Retinol Serum,product,positive,phrase,9,finished bottle,2,3.8
+CeraVe,Resurfacing Retinol Serum,product,positive,phrase,10,dark spots,2,3.8
+CeraVe,Resurfacing Retinol Serum,product,positive,phrase,11,bought recommendation,2,3.8
+CeraVe,Resurfacing Retinol Serum,product,positive,phrase,12,bottle lasts,2,3.8
+CeraVe,Resurfacing Retinol Serum,product,positive,phrase,13,acne marks,2,3.8
+CeraVe,Resurfacing Retinol Serum,product,negative,word,1,extremely,2,22.2
+CeraVe,Resurfacing Retinol Serum,product,negative,word,2,don,2,22.2
+CeraVe,Resurfacing Retinol Serum,product,negative,word,3,broke,2,22.2
+CeraVe,Skin Renewing Day Cream,product,all,word,1,soft,9,22.0
+CeraVe,Skin Renewing Day Cream,product,all,word,2,spf,8,19.5
+CeraVe,Skin Renewing Day Cream,product,all,word,3,smooth,8,19.5
+CeraVe,Skin Renewing Day Cream,product,all,word,4,day,7,17.1
+CeraVe,Skin Renewing Day Cream,product,all,word,5,dry,7,17.1
+CeraVe,Skin Renewing Day Cream,product,all,word,6,white,6,14.6
+CeraVe,Skin Renewing Day Cream,product,all,word,7,makeup,6,14.6
+CeraVe,Skin Renewing Day Cream,product,all,word,8,feels,5,12.2
+CeraVe,Skin Renewing Day Cream,product,all,word,9,daily,5,12.2
+CeraVe,Skin Renewing Day Cream,product,all,word,10,greasy,5,12.2
+CeraVe,Skin Renewing Day Cream,product,all,word,11,texture,5,12.2
+CeraVe,Skin Renewing Day Cream,product,all,word,12,sunscreen,5,12.2
+CeraVe,Skin Renewing Day Cream,product,all,word,13,likes,4,9.8
+CeraVe,Skin Renewing Day Cream,product,all,word,14,loves,4,9.8
+CeraVe,Skin Renewing Day Cream,product,all,word,15,lightweight,4,9.8
+CeraVe,Skin Renewing Day Cream,product,all,phrase,1,feels soft,4,9.8
+CeraVe,Skin Renewing Day Cream,product,all,phrase,2,absorbs quickly,3,7.3
+CeraVe,Skin Renewing Day Cream,product,all,phrase,3,leaves white,2,4.9
+CeraVe,Skin Renewing Day Cream,product,all,phrase,4,soft hydrated,2,4.9
+CeraVe,Skin Renewing Day Cream,product,all,phrase,5,keeps soft,2,4.9
+CeraVe,Skin Renewing Day Cream,product,all,phrase,6,hyaluronic acid,2,4.9
+CeraVe,Skin Renewing Day Cream,product,all,phrase,7,greasiness absorbs quickly,2,4.9
+CeraVe,Skin Renewing Day Cream,product,all,phrase,8,hard spread,2,4.9
+CeraVe,Skin Renewing Day Cream,product,all,phrase,9,greasiness absorbs,2,4.9
+CeraVe,Skin Renewing Day Cream,product,all,phrase,10,built-in spf,2,4.9
+CeraVe,Skin Renewing Day Cream,product,positive,word,1,soft,9,40.9
+CeraVe,Skin Renewing Day Cream,product,positive,word,2,smooth,8,36.4
+CeraVe,Skin Renewing Day Cream,product,positive,word,3,spf,6,27.3
+CeraVe,Skin Renewing Day Cream,product,positive,word,4,texture,5,22.7
+CeraVe,Skin Renewing Day Cream,product,positive,word,5,daily,5,22.7
+CeraVe,Skin Renewing Day Cream,product,positive,word,6,day,5,22.7
+CeraVe,Skin Renewing Day Cream,product,positive,word,7,lightweight,4,18.2
+CeraVe,Skin Renewing Day Cream,product,positive,word,8,absorbs,4,18.2
+CeraVe,Skin Renewing Day Cream,product,positive,word,9,greasy,4,18.2
+CeraVe,Skin Renewing Day Cream,product,positive,word,10,feels,4,18.2
+CeraVe,Skin Renewing Day Cream,product,positive,word,11,sunscreen,4,18.2
+CeraVe,Skin Renewing Day Cream,product,positive,word,12,makeup,4,18.2
+CeraVe,Skin Renewing Day Cream,product,positive,word,13,quickly,3,13.6
+CeraVe,Skin Renewing Day Cream,product,positive,word,14,works,3,13.6
+CeraVe,Skin Renewing Day Cream,product,positive,word,15,greasiness,3,13.6
+CeraVe,Skin Renewing Day Cream,product,positive,phrase,1,feels soft,4,18.2
+CeraVe,Skin Renewing Day Cream,product,positive,phrase,2,absorbs quickly,3,13.6
+CeraVe,Skin Renewing Day Cream,product,positive,phrase,3,soft hydrated,2,9.1
+CeraVe,Skin Renewing Day Cream,product,positive,phrase,4,greasiness absorbs quickly,2,9.1
+CeraVe,Skin Renewing Day Cream,product,positive,phrase,5,keeps soft,2,9.1
+CeraVe,Skin Renewing Day Cream,product,positive,phrase,6,greasiness absorbs,2,9.1
+CeraVe,Skin Renewing Day Cream,product,positive,phrase,7,built-in spf,2,9.1
+CeraVe,Skin Renewing Day Cream,product,negative,word,1,white,5,29.4
+CeraVe,Skin Renewing Day Cream,product,negative,word,2,dry,5,29.4
+CeraVe,Skin Renewing Day Cream,product,negative,word,3,pilled,3,17.6
+CeraVe,Skin Renewing Day Cream,product,negative,word,4,hard,3,17.6
+CeraVe,Skin Renewing Day Cream,product,negative,word,5,absorb,3,17.6
+CeraVe,Skin Renewing Day Cream,product,negative,word,6,foundation,3,17.6
+CeraVe,Skin Renewing Day Cream,product,negative,word,7,zinc,2,11.8
+CeraVe,Skin Renewing Day Cream,product,negative,word,8,unevenly,2,11.8
+CeraVe,Skin Renewing Day Cream,product,negative,word,9,underneath,2,11.8
+CeraVe,Skin Renewing Day Cream,product,negative,word,10,spread,2,11.8
+CeraVe,Skin Renewing Day Cream,product,negative,word,11,return,2,11.8
+CeraVe,Skin Renewing Day Cream,product,negative,word,12,spf,2,11.8
+CeraVe,Skin Renewing Day Cream,product,negative,word,13,leaves,2,11.8
+CeraVe,Skin Renewing Day Cream,product,negative,word,14,likes,2,11.8
+CeraVe,Skin Renewing Day Cream,product,negative,word,15,people,2,11.8
+CeraVe,Skin Renewing Day Cream,product,negative,phrase,1,leaves white,2,11.8
+CeraVe,Skin Renewing Day Cream,product,negative,phrase,2,hard spread,2,11.8
+CeraVe,Skin Renewing Retinol Serum,product,all,word,1,great,10,20.8
+CeraVe,Skin Renewing Retinol Serum,product,all,word,2,lines,9,18.8
+CeraVe,Skin Renewing Retinol Serum,product,all,word,3,texture,7,14.6
+CeraVe,Skin Renewing Retinol Serum,product,all,word,4,good,7,14.6
+CeraVe,Skin Renewing Retinol Serum,product,all,word,5,fine,7,14.6
+CeraVe,Skin Renewing Retinol Serum,product,all,word,6,smoother,6,12.5
+CeraVe,Skin Renewing Retinol Serum,product,all,word,7,results,6,12.5
+CeraVe,Skin Renewing Retinol Serum,product,all,word,8,works,5,10.4
+CeraVe,Skin Renewing Retinol Serum,product,all,word,9,night,5,10.4
+CeraVe,Skin Renewing Retinol Serum,product,all,word,10,lightweight,5,10.4
+CeraVe,Skin Renewing Retinol Serum,product,all,word,11,price,5,10.4
+CeraVe,Skin Renewing Retinol Serum,product,all,word,12,irritation,5,10.4
+CeraVe,Skin Renewing Retinol Serum,product,all,word,13,recommends,5,10.4
+CeraVe,Skin Renewing Retinol Serum,product,all,word,14,absorbs,5,10.4
+CeraVe,Skin Renewing Retinol Serum,product,all,word,15,better,5,10.4
+CeraVe,Skin Renewing Retinol Serum,product,all,phrase,1,fine lines,5,10.4
+CeraVe,Skin Renewing Retinol Serum,product,all,phrase,2,long way,3,6.2
+CeraVe,Skin Renewing Retinol Serum,product,all,phrase,3,little goes,3,6.2
+CeraVe,Skin Renewing Retinol Serum,product,all,phrase,4,little goes long,3,6.2
+CeraVe,Skin Renewing Retinol Serum,product,all,phrase,5,goes long,3,6.2
+CeraVe,Skin Renewing Retinol Serum,product,all,phrase,6,goes long way,3,6.2
+CeraVe,Skin Renewing Retinol Serum,product,all,phrase,7,recommends pairing,2,4.2
+CeraVe,Skin Renewing Retinol Serum,product,all,phrase,8,improves texture,2,4.2
+CeraVe,Skin Renewing Retinol Serum,product,all,phrase,9,great light,2,4.2
+CeraVe,Skin Renewing Retinol Serum,product,all,phrase,10,great night,2,4.2
+CeraVe,Skin Renewing Retinol Serum,product,all,phrase,11,easy apply,2,4.2
+CeraVe,Skin Renewing Retinol Serum,product,all,phrase,12,better tried,2,4.2
+CeraVe,Skin Renewing Retinol Serum,product,positive,word,1,great,10,25.6
+CeraVe,Skin Renewing Retinol Serum,product,positive,word,2,lines,8,20.5
+CeraVe,Skin Renewing Retinol Serum,product,positive,word,3,fine,7,17.9
+CeraVe,Skin Renewing Retinol Serum,product,positive,word,4,good,7,17.9
+CeraVe,Skin Renewing Retinol Serum,product,positive,word,5,texture,7,17.9
+CeraVe,Skin Renewing Retinol Serum,product,positive,word,6,absorbs,5,12.8
+CeraVe,Skin Renewing Retinol Serum,product,positive,word,7,smoother,5,12.8
+CeraVe,Skin Renewing Retinol Serum,product,positive,word,8,price,5,12.8
+CeraVe,Skin Renewing Retinol Serum,product,positive,word,9,results,5,12.8
+CeraVe,Skin Renewing Retinol Serum,product,positive,word,10,better,5,12.8
+CeraVe,Skin Renewing Retinol Serum,product,positive,word,11,recommends,5,12.8
+CeraVe,Skin Renewing Retinol Serum,product,positive,word,12,works,5,12.8
+CeraVe,Skin Renewing Retinol Serum,product,positive,word,13,smooth,4,10.3
+CeraVe,Skin Renewing Retinol Serum,product,positive,word,14,smell,4,10.3
+CeraVe,Skin Renewing Retinol Serum,product,positive,word,15,gentle,4,10.3
+CeraVe,Skin Renewing Retinol Serum,product,positive,phrase,1,fine lines,5,12.8
+CeraVe,Skin Renewing Retinol Serum,product,positive,phrase,2,long way,3,7.7
+CeraVe,Skin Renewing Retinol Serum,product,positive,phrase,3,little goes,3,7.7
+CeraVe,Skin Renewing Retinol Serum,product,positive,phrase,4,little goes long,3,7.7
+CeraVe,Skin Renewing Retinol Serum,product,positive,phrase,5,goes long,3,7.7
+CeraVe,Skin Renewing Retinol Serum,product,positive,phrase,6,goes long way,3,7.7
+CeraVe,Skin Renewing Retinol Serum,product,positive,phrase,7,recommends pairing,2,5.1
+CeraVe,Skin Renewing Retinol Serum,product,positive,phrase,8,improves texture,2,5.1
+CeraVe,Skin Renewing Retinol Serum,product,positive,phrase,9,great light,2,5.1
+CeraVe,Skin Renewing Retinol Serum,product,positive,phrase,10,great night,2,5.1
+CeraVe,Skin Renewing Retinol Serum,product,positive,phrase,11,easy apply,2,5.1
+CeraVe,Skin Renewing Retinol Serum,product,positive,phrase,12,better tried,2,5.1
+CeraVe,Skin Renewing Retinol Serum,product,negative,word,1,watery,2,28.6
+CeraVe,Skin Renewing Retinol Serum,product,negative,word,2,second,2,28.6
+CeraVe,Skin Renewing Retinol Serum,product,negative,word,3,night,2,28.6
+CeraVe,Skin Renewing Retinol Serum,product,negative,word,4,improvement,2,28.6
+CeraVe,Skin Renewing Retinol Serum,product,negative,word,5,does,2,28.6
+CeraVe,Skin Renewing Retinol Serum,product,negative,word,6,bottle,2,28.6
+La Roche-Posay,Redermic R Retinol Cream,product,all,word,1,texture,9,22.5
+La Roche-Posay,Redermic R Retinol Cream,product,all,word,2,great,8,20.0
+La Roche-Posay,Redermic R Retinol Cream,product,all,word,3,good,7,17.5
+La Roche-Posay,Redermic R Retinol Cream,product,all,word,4,lines,7,17.5
+La Roche-Posay,Redermic R Retinol Cream,product,all,word,5,difference,6,15.0
+La Roche-Posay,Redermic R Retinol Cream,product,all,word,6,absorbs,6,15.0
+La Roche-Posay,Redermic R Retinol Cream,product,all,word,7,results,6,15.0
+La Roche-Posay,Redermic R Retinol Cream,product,all,word,8,gentle,6,15.0
+La Roche-Posay,Redermic R Retinol Cream,product,all,word,9,visible,5,12.5
+La Roche-Posay,Redermic R Retinol Cream,product,all,word,10,fine,5,12.5
+La Roche-Posay,Redermic R Retinol Cream,product,all,word,11,sensitive,5,12.5
+La Roche-Posay,Redermic R Retinol Cream,product,all,word,12,effective,4,10.0
+La Roche-Posay,Redermic R Retinol Cream,product,all,word,13,excellent,4,10.0
+La Roche-Posay,Redermic R Retinol Cream,product,all,word,14,redness,4,10.0
+La Roche-Posay,Redermic R Retinol Cream,product,all,word,15,redermic,4,10.0
+La Roche-Posay,Redermic R Retinol Cream,product,all,phrase,1,fine lines,5,12.5
+La Roche-Posay,Redermic R Retinol Cream,product,all,phrase,2,smoother texture,3,7.5
+La Roche-Posay,Redermic R Retinol Cream,product,all,phrase,3,visible results,3,7.5
+La Roche-Posay,Redermic R Retinol Cream,product,all,phrase,4,absorbs fast,3,7.5
+La Roche-Posay,Redermic R Retinol Cream,product,all,phrase,5,visible results weeks,2,5.0
+La Roche-Posay,Redermic R Retinol Cream,product,all,phrase,6,roche-posay redermic,2,5.0
+La Roche-Posay,Redermic R Retinol Cream,product,all,phrase,7,texture absorbs,2,5.0
+La Roche-Posay,Redermic R Retinol Cream,product,all,phrase,8,results weeks,2,5.0
+La Roche-Posay,Redermic R Retinol Cream,product,all,phrase,9,improves texture,2,5.0
+La Roche-Posay,Redermic R Retinol Cream,product,all,phrase,10,gentle effective,2,5.0
+La Roche-Posay,Redermic R Retinol Cream,product,all,phrase,11,good sensitive,2,5.0
+La Roche-Posay,Redermic R Retinol Cream,product,all,phrase,12,evens tone,2,5.0
+La Roche-Posay,Redermic R Retinol Cream,product,all,phrase,13,effective anti-aging,2,5.0
+La Roche-Posay,Redermic R Retinol Cream,product,positive,word,1,texture,9,27.3
+La Roche-Posay,Redermic R Retinol Cream,product,positive,word,2,great,8,24.2
+La Roche-Posay,Redermic R Retinol Cream,product,positive,word,3,absorbs,6,18.2
+La Roche-Posay,Redermic R Retinol Cream,product,positive,word,4,good,6,18.2
+La Roche-Posay,Redermic R Retinol Cream,product,positive,word,5,lines,6,18.2
+La Roche-Posay,Redermic R Retinol Cream,product,positive,word,6,results,6,18.2
+La Roche-Posay,Redermic R Retinol Cream,product,positive,word,7,visible,5,15.2
+La Roche-Posay,Redermic R Retinol Cream,product,positive,word,8,fine,5,15.2
+La Roche-Posay,Redermic R Retinol Cream,product,positive,word,9,gentle,5,15.2
+La Roche-Posay,Redermic R Retinol Cream,product,positive,word,10,smooth,4,12.1
+La Roche-Posay,Redermic R Retinol Cream,product,positive,word,11,light,4,12.1
+La Roche-Posay,Redermic R Retinol Cream,product,positive,word,12,irritation,4,12.1
+La Roche-Posay,Redermic R Retinol Cream,product,positive,word,13,smoother,4,12.1
+La Roche-Posay,Redermic R Retinol Cream,product,positive,word,14,sensitive,4,12.1
+La Roche-Posay,Redermic R Retinol Cream,product,positive,word,15,redness,4,12.1
+La Roche-Posay,Redermic R Retinol Cream,product,positive,phrase,1,fine lines,5,15.2
+La Roche-Posay,Redermic R Retinol Cream,product,positive,phrase,2,smoother texture,3,9.1
+La Roche-Posay,Redermic R Retinol Cream,product,positive,phrase,3,visible results,3,9.1
+La Roche-Posay,Redermic R Retinol Cream,product,positive,phrase,4,absorbs fast,3,9.1
+La Roche-Posay,Redermic R Retinol Cream,product,positive,phrase,5,visible results weeks,2,6.1
+La Roche-Posay,Redermic R Retinol Cream,product,positive,phrase,6,texture absorbs,2,6.1
+La Roche-Posay,Redermic R Retinol Cream,product,positive,phrase,7,roche-posay redermic,2,6.1
+La Roche-Posay,Redermic R Retinol Cream,product,positive,phrase,8,improves texture,2,6.1
+La Roche-Posay,Redermic R Retinol Cream,product,positive,phrase,9,results weeks,2,6.1
+La Roche-Posay,Redermic R Retinol Cream,product,positive,phrase,10,gentle effective,2,6.1
+La Roche-Posay,Redermic R Retinol Cream,product,positive,phrase,11,effective anti-aging,2,6.1
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,all,word,1,smoother,8,17.0
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,all,word,2,great,7,14.9
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,all,word,3,results,6,12.8
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,all,word,4,texture,6,12.8
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,all,word,5,loves,6,12.8
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,all,word,6,irritation,6,12.8
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,all,word,7,good,6,12.8
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,all,word,8,gentle,5,10.6
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,all,word,9,lines,5,10.6
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,all,word,10,love,5,10.6
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,all,word,11,excellent,5,10.6
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,all,word,12,weeks,4,8.5
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,all,word,13,serums,4,8.5
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,all,word,14,likes,4,8.5
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,all,word,15,perfect,4,8.5
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,all,phrase,1,fine lines,3,6.4
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,all,phrase,2,night routine,2,4.3
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,all,phrase,3,smoother brighter,2,4.3
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,all,phrase,4,loves brand,2,4.3
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,all,phrase,5,long time,2,4.3
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,all,phrase,6,gentler retinols,2,4.3
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,all,phrase,7,gentle effective,2,4.3
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,all,phrase,8,expression lines,2,4.3
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,all,phrase,9,early judge,2,4.3
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,all,phrase,10,brand serums,2,4.3
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,all,phrase,11,absorbs greasiness,2,4.3
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,positive,word,1,smoother,8,20.5
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,positive,word,2,great,7,17.9
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,positive,word,3,texture,6,15.4
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,positive,word,4,irritation,6,15.4
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,positive,word,5,loves,5,12.8
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,positive,word,6,gentle,5,12.8
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,positive,word,7,lines,5,12.8
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,positive,word,8,results,5,12.8
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,positive,word,9,love,5,12.8
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,positive,word,10,excellent,5,12.8
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,positive,word,11,good,5,12.8
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,positive,word,12,brighter,4,10.3
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,positive,word,13,weeks,4,10.3
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,positive,word,14,happy,4,10.3
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,positive,word,15,absorbs,4,10.3
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,positive,phrase,1,fine lines,3,7.7
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,positive,phrase,2,smoother brighter,2,5.1
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,positive,phrase,3,night routine,2,5.1
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,positive,phrase,4,long time,2,5.1
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,positive,phrase,5,gentler retinols,2,5.1
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,positive,phrase,6,gentle effective,2,5.1
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,positive,phrase,7,expression lines,2,5.1
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,positive,phrase,8,early judge,2,5.1
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,positive,phrase,9,brand serums,2,5.1
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,positive,phrase,10,absorbs greasiness,2,5.1
+La Roche-Posay,Retinol B3 Pure Retinol Serum,product,negative,word,1,try,2,28.6
+Olay,Regenerist Retinol Starter Lotion,product,all,word,1,starter,11,23.9
+Olay,Regenerist Retinol Starter Lotion,product,all,word,2,good,8,17.4
+Olay,Regenerist Retinol Starter Lotion,product,all,word,3,absorbs,8,17.4
+Olay,Regenerist Retinol Starter Lotion,product,all,word,4,smoother,7,15.2
+Olay,Regenerist Retinol Starter Lotion,product,all,word,5,night,6,13.0
+Olay,Regenerist Retinol Starter Lotion,product,all,word,6,light,6,13.0
+Olay,Regenerist Retinol Starter Lotion,product,all,word,7,sensitive,6,13.0
+Olay,Regenerist Retinol Starter Lotion,product,all,word,8,greasy,5,10.9
+Olay,Regenerist Retinol Starter Lotion,product,all,word,9,lightweight,5,10.9
+Olay,Regenerist Retinol Starter Lotion,product,all,word,10,beginners,5,10.9
+Olay,Regenerist Retinol Starter Lotion,product,all,word,11,easy,5,10.9
+Olay,Regenerist Retinol Starter Lotion,product,all,word,12,results,5,10.9
+Olay,Regenerist Retinol Starter Lotion,product,all,word,13,nightly,5,10.9
+Olay,Regenerist Retinol Starter Lotion,product,all,word,14,weeks,4,8.7
+Olay,Regenerist Retinol Starter Lotion,product,all,word,15,feels,4,8.7
+Olay,Regenerist Retinol Starter Lotion,product,all,phrase,1,absorbs quickly,4,8.7
+Olay,Regenerist Retinol Starter Lotion,product,all,phrase,2,lightweight absorbs,3,6.5
+Olay,Regenerist Retinol Starter Lotion,product,all,phrase,3,lightweight absorbs quickly,2,4.3
+Olay,Regenerist Retinol Starter Lotion,product,all,phrase,4,niacinamide peptides,2,4.3
+Olay,Regenerist Retinol Starter Lotion,product,all,phrase,5,good value,2,4.3
+Olay,Regenerist Retinol Starter Lotion,product,all,phrase,6,fine lines,2,4.3
+Olay,Regenerist Retinol Starter Lotion,product,positive,word,1,starter,10,25.0
+Olay,Regenerist Retinol Starter Lotion,product,positive,word,2,good,8,20.0
+Olay,Regenerist Retinol Starter Lotion,product,positive,word,3,absorbs,8,20.0
+Olay,Regenerist Retinol Starter Lotion,product,positive,word,4,smoother,7,17.5
+Olay,Regenerist Retinol Starter Lotion,product,positive,word,5,night,6,15.0
+Olay,Regenerist Retinol Starter Lotion,product,positive,word,6,light,6,15.0
+Olay,Regenerist Retinol Starter Lotion,product,positive,word,7,easy,5,12.5
+Olay,Regenerist Retinol Starter Lotion,product,positive,word,8,lightweight,5,12.5
+Olay,Regenerist Retinol Starter Lotion,product,positive,word,9,nightly,5,12.5
+Olay,Regenerist Retinol Starter Lotion,product,positive,word,10,greasy,5,12.5
+Olay,Regenerist Retinol Starter Lotion,product,positive,word,11,love,4,10.0
+Olay,Regenerist Retinol Starter Lotion,product,positive,word,12,quickly,4,10.0
+Olay,Regenerist Retinol Starter Lotion,product,positive,word,13,results,4,10.0
+Olay,Regenerist Retinol Starter Lotion,product,positive,word,14,silky,4,10.0
+Olay,Regenerist Retinol Starter Lotion,product,positive,word,15,sensitive,4,10.0
+Olay,Regenerist Retinol Starter Lotion,product,positive,phrase,1,absorbs quickly,4,10.0
+Olay,Regenerist Retinol Starter Lotion,product,positive,phrase,2,lightweight absorbs,3,7.5
+Olay,Regenerist Retinol Starter Lotion,product,positive,phrase,3,niacinamide peptides,2,5.0
+Olay,Regenerist Retinol Starter Lotion,product,positive,phrase,4,lightweight absorbs quickly,2,5.0
+Olay,Regenerist Retinol Starter Lotion,product,positive,phrase,5,good value,2,5.0
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,all,word,1,texture,7,13.7
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,all,word,2,great,7,13.7
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,all,word,3,love,6,11.8
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,all,word,4,smooth,6,11.8
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,all,word,5,recommends,5,9.8
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,all,word,6,absorbs,5,9.8
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,all,word,7,amazing,5,9.8
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,all,word,8,difference,5,9.8
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,all,word,9,max,4,7.8
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,all,word,10,routine,4,7.8
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,all,word,11,good,4,7.8
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,all,word,12,lightweight,4,7.8
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,all,word,13,works,3,5.9
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,all,word,14,wrinkles,3,5.9
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,all,word,15,sensitive,3,5.9
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,all,phrase,1,work looks,2,3.9
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,all,phrase,2,love texture,2,3.9
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,all,phrase,3,highly recommends,2,3.9
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,positive,word,1,texture,7,17.9
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,positive,word,2,great,7,17.9
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,positive,word,3,smooth,6,15.4
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,positive,word,4,love,6,15.4
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,positive,word,5,recommends,5,12.8
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,positive,word,6,difference,5,12.8
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,positive,word,7,absorbs,5,12.8
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,positive,word,8,amazing,5,12.8
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,positive,word,9,lightweight,4,10.3
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,positive,word,10,routine,4,10.3
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,positive,word,11,good,4,10.3
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,positive,word,12,uses,3,7.7
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,positive,word,13,night,3,7.7
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,positive,word,14,starting,3,7.7
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,positive,word,15,hydrated,3,7.7
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,positive,phrase,1,love texture,2,5.1
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,positive,phrase,2,highly recommends,2,5.1
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,negative,word,1,video,2,22.2
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,negative,word,2,peeling,2,22.2
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,negative,word,3,max,2,22.2
+Olay,Regenerist Retinol24 MAX Night Moisturizer,product,negative,word,4,bad,2,22.2
+Olay,Regenerist Retinol24 Night Moisturizer,product,all,word,1,night,17,15.7
+Olay,Regenerist Retinol24 Night Moisturizer,product,all,word,2,love,15,13.9
+Olay,Regenerist Retinol24 Night Moisturizer,product,all,word,3,soft,14,13.0
+Olay,Regenerist Retinol24 Night Moisturizer,product,all,word,4,loves,13,12.0
+Olay,Regenerist Retinol24 Night Moisturizer,product,all,word,5,good,8,7.4
+Olay,Regenerist Retinol24 Night Moisturizer,product,all,word,6,smooth,7,6.5
+Olay,Regenerist Retinol24 Night Moisturizer,product,all,word,7,texture,6,5.6
+Olay,Regenerist Retinol24 Night Moisturizer,product,all,word,8,olaypartner,6,5.6
+Olay,Regenerist Retinol24 Night Moisturizer,product,all,word,9,fragrance-free,6,5.6
+Olay,Regenerist Retinol24 Night Moisturizer,product,all,word,10,amazing,6,5.6
+Olay,Regenerist Retinol24 Night Moisturizer,product,all,word,11,tried,5,4.6
+Olay,Regenerist Retinol24 Night Moisturizer,product,all,word,12,moisturizer,5,4.6
+Olay,Regenerist Retinol24 Night Moisturizer,product,all,word,13,greasy,5,4.6
+Olay,Regenerist Retinol24 Night Moisturizer,product,all,word,14,creams,5,4.6
+Olay,Regenerist Retinol24 Night Moisturizer,product,all,word,15,best,5,4.6
+Olay,Regenerist Retinol24 Night Moisturizer,product,all,phrase,1,night moisturizer,5,4.6
+Olay,Regenerist Retinol24 Night Moisturizer,product,all,phrase,2,soft smooth,4,3.7
+Olay,Regenerist Retinol24 Night Moisturizer,product,all,phrase,3,night repairing,3,2.8
+Olay,Regenerist Retinol24 Night Moisturizer,product,all,phrase,4,dark spots,3,2.8
+Olay,Regenerist Retinol24 Night Moisturizer,product,all,phrase,5,starting night moisturizer,2,1.9
+Olay,Regenerist Retinol24 Night Moisturizer,product,all,phrase,6,texture soft,2,1.9
+Olay,Regenerist Retinol24 Night Moisturizer,product,all,phrase,7,soft hydrated,2,1.9
+Olay,Regenerist Retinol24 Night Moisturizer,product,all,phrase,8,soft olaypartner,2,1.9
+Olay,Regenerist Retinol24 Night Moisturizer,product,all,phrase,9,starting night,2,1.9
+Olay,Regenerist Retinol24 Night Moisturizer,product,all,phrase,10,prescription tretinoin,2,1.9
+Olay,Regenerist Retinol24 Night Moisturizer,product,all,phrase,11,need try,2,1.9
+Olay,Regenerist Retinol24 Night Moisturizer,product,all,phrase,12,moisturizer loves keeps,2,1.9
+Olay,Regenerist Retinol24 Night Moisturizer,product,all,phrase,13,moisturizer loves,2,1.9
+Olay,Regenerist Retinol24 Night Moisturizer,product,all,phrase,14,night moisturizer loves,2,1.9
+Olay,Regenerist Retinol24 Night Moisturizer,product,all,phrase,15,loves keeps soft,2,1.9
+Olay,Regenerist Retinol24 Night Moisturizer,product,positive,word,1,night,15,18.1
+Olay,Regenerist Retinol24 Night Moisturizer,product,positive,word,2,love,15,18.1
+Olay,Regenerist Retinol24 Night Moisturizer,product,positive,word,3,soft,14,16.9
+Olay,Regenerist Retinol24 Night Moisturizer,product,positive,word,4,loves,12,14.5
+Olay,Regenerist Retinol24 Night Moisturizer,product,positive,word,5,good,8,9.6
+Olay,Regenerist Retinol24 Night Moisturizer,product,positive,word,6,smooth,7,8.4
+Olay,Regenerist Retinol24 Night Moisturizer,product,positive,word,7,amazing,6,7.2
+Olay,Regenerist Retinol24 Night Moisturizer,product,positive,word,8,olaypartner,6,7.2
+Olay,Regenerist Retinol24 Night Moisturizer,product,positive,word,9,texture,6,7.2
+Olay,Regenerist Retinol24 Night Moisturizer,product,positive,word,10,moisturizer,5,6.0
+Olay,Regenerist Retinol24 Night Moisturizer,product,positive,word,11,feels,5,6.0
+Olay,Regenerist Retinol24 Night Moisturizer,product,positive,word,12,best,5,6.0
+Olay,Regenerist Retinol24 Night Moisturizer,product,positive,word,13,fragrance-free,5,6.0
+Olay,Regenerist Retinol24 Night Moisturizer,product,positive,word,14,try,5,6.0
+Olay,Regenerist Retinol24 Night Moisturizer,product,positive,word,15,feel,5,6.0
+Olay,Regenerist Retinol24 Night Moisturizer,product,positive,phrase,1,night moisturizer,5,6.0
+Olay,Regenerist Retinol24 Night Moisturizer,product,positive,phrase,2,soft smooth,4,4.8
+Olay,Regenerist Retinol24 Night Moisturizer,product,positive,phrase,3,night repairing,3,3.6
+Olay,Regenerist Retinol24 Night Moisturizer,product,positive,phrase,4,dark spots,3,3.6
+Olay,Regenerist Retinol24 Night Moisturizer,product,positive,phrase,5,starting night moisturizer,2,2.4
+Olay,Regenerist Retinol24 Night Moisturizer,product,positive,phrase,6,texture soft,2,2.4
+Olay,Regenerist Retinol24 Night Moisturizer,product,positive,phrase,7,soft hydrated,2,2.4
+Olay,Regenerist Retinol24 Night Moisturizer,product,positive,phrase,8,soft olaypartner,2,2.4
+Olay,Regenerist Retinol24 Night Moisturizer,product,positive,phrase,9,starting night,2,2.4
+Olay,Regenerist Retinol24 Night Moisturizer,product,positive,phrase,10,prescription tretinoin,2,2.4
+Olay,Regenerist Retinol24 Night Moisturizer,product,positive,phrase,11,need try,2,2.4
+Olay,Regenerist Retinol24 Night Moisturizer,product,positive,phrase,12,moisturizer loves keeps,2,2.4
+Olay,Regenerist Retinol24 Night Moisturizer,product,positive,phrase,13,moisturizer loves,2,2.4
+Olay,Regenerist Retinol24 Night Moisturizer,product,positive,phrase,14,night moisturizer loves,2,2.4
+Olay,Regenerist Retinol24 Night Moisturizer,product,positive,phrase,15,loves keeps soft,2,2.4
+Olay,Regenerist Retinol24 Night Moisturizer,product,negative,word,1,wish,3,15.0
+Olay,Regenerist Retinol24 Night Moisturizer,product,negative,word,2,peeling,3,15.0
+Olay,Regenerist Retinol24 Night Moisturizer,product,negative,word,3,wasn,2,10.0
+Olay,Regenerist Retinol24 Night Moisturizer,product,negative,word,4,switched,2,10.0
+Olay,Regenerist Retinol24 Night Moisturizer,product,negative,word,5,red,2,10.0
+Olay,Regenerist Retinol24 Night Moisturizer,product,negative,word,6,normal,2,10.0
+Olay,Regenerist Retinol24 Night Moisturizer,product,negative,word,7,night,2,10.0
+Olay,Regenerist Retinol24 Night Moisturizer,product,negative,word,8,flaky,2,10.0
+Olay,Regenerist Retinol24 Night Moisturizer,product,negative,word,9,buy,2,10.0
+Olay,Regenerist Retinol24 Night Moisturizer,product,negative,word,10,burning,2,10.0
+Olay,Retinol24 MAX Night Smoothing Serum,product,all,word,1,good,4,17.4
+Olay,Retinol24 MAX Night Smoothing Serum,product,all,word,2,feel,3,13.0
+Olay,Retinol24 MAX Night Smoothing Serum,product,all,word,3,bottle,3,13.0
+Olay,Retinol24 MAX Night Smoothing Serum,product,all,word,4,texture,2,8.7
+Olay,Retinol24 MAX Night Smoothing Serum,product,all,word,5,worth,2,8.7
+Olay,Retinol24 MAX Night Smoothing Serum,product,all,word,6,works,2,8.7
+Olay,Retinol24 MAX Night Smoothing Serum,product,all,word,7,liked,2,8.7
+Olay,Retinol24 MAX Night Smoothing Serum,product,all,word,8,night,2,8.7
+Olay,Retinol24 MAX Night Smoothing Serum,product,all,word,9,results,2,8.7
+Olay,Retinol24 MAX Night Smoothing Serum,product,all,word,10,great,2,8.7
+Olay,Retinol24 MAX Night Smoothing Serum,product,all,word,11,buy,2,8.7
+Olay,Retinol24 MAX Night Smoothing Serum,product,all,word,12,better,2,8.7
+Olay,Retinol24 MAX Night Smoothing Serum,product,all,word,13,beginners,2,8.7
+Olay,Retinol24 MAX Night Smoothing Serum,product,all,word,14,amazon,2,8.7
+Olay,Retinol24 MAX Night Smoothing Serum,product,positive,word,1,good,4,25.0
+Olay,Retinol24 MAX Night Smoothing Serum,product,positive,word,2,texture,2,12.5
+Olay,Retinol24 MAX Night Smoothing Serum,product,positive,word,3,results,2,12.5
+Olay,Retinol24 MAX Night Smoothing Serum,product,positive,word,4,night,2,12.5
+Olay,Retinol24 MAX Night Smoothing Serum,product,positive,word,5,great,2,12.5
+Olay,Retinol24 MAX Night Smoothing Serum,product,negative,word,1,bottle,2,40.0
+Olay,Retinol24 MAX Night Smoothing Serum,product,negative,word,2,amazon,2,40.0
+RoC,Derm Correxion Contour Cream,product,all,word,1,neck,9,33.3
+RoC,Derm Correxion Contour Cream,product,all,word,2,results,6,22.2
+RoC,Derm Correxion Contour Cream,product,all,word,3,good,6,22.2
+RoC,Derm Correxion Contour Cream,product,all,word,4,weeks,3,11.1
+RoC,Derm Correxion Contour Cream,product,all,word,5,noticeable,3,11.1
+RoC,Derm Correxion Contour Cream,product,all,word,6,firming,3,11.1
+RoC,Derm Correxion Contour Cream,product,all,word,7,doesn,3,11.1
+RoC,Derm Correxion Contour Cream,product,all,word,8,week,3,11.1
+RoC,Derm Correxion Contour Cream,product,all,word,9,favorite,3,11.1
+RoC,Derm Correxion Contour Cream,product,all,word,10,work,2,7.4
+RoC,Derm Correxion Contour Cream,product,all,word,11,wrinkles,2,7.4
+RoC,Derm Correxion Contour Cream,product,all,word,12,worth,2,7.4
+RoC,Derm Correxion Contour Cream,product,all,word,13,new,2,7.4
+RoC,Derm Correxion Contour Cream,product,all,word,14,night,2,7.4
+RoC,Derm Correxion Contour Cream,product,all,word,15,price,2,7.4
+RoC,Derm Correxion Contour Cream,product,all,phrase,1,noticeable firming,2,7.4
+RoC,Derm Correxion Contour Cream,product,all,phrase,2,neck chest,2,7.4
+RoC,Derm Correxion Contour Cream,product,all,phrase,3,favorite neck,2,7.4
+RoC,Derm Correxion Contour Cream,product,positive,word,1,neck,5,29.4
+RoC,Derm Correxion Contour Cream,product,positive,word,2,good,5,29.4
+RoC,Derm Correxion Contour Cream,product,positive,word,3,results,5,29.4
+RoC,Derm Correxion Contour Cream,product,positive,word,4,noticeable,3,17.6
+RoC,Derm Correxion Contour Cream,product,positive,word,5,favorite,3,17.6
+RoC,Derm Correxion Contour Cream,product,positive,word,6,week,2,11.8
+RoC,Derm Correxion Contour Cream,product,positive,word,7,weeks,2,11.8
+RoC,Derm Correxion Contour Cream,product,positive,word,8,worth,2,11.8
+RoC,Derm Correxion Contour Cream,product,positive,word,9,super,2,11.8
+RoC,Derm Correxion Contour Cream,product,positive,word,10,price,2,11.8
+RoC,Derm Correxion Contour Cream,product,positive,word,11,moisturising,2,11.8
+RoC,Derm Correxion Contour Cream,product,positive,word,12,slightly,2,11.8
+RoC,Derm Correxion Contour Cream,product,positive,word,13,lines,2,11.8
+RoC,Derm Correxion Contour Cream,product,positive,word,14,firming,2,11.8
+RoC,Derm Correxion Contour Cream,product,positive,word,15,days,2,11.8
+RoC,Derm Correxion Contour Cream,product,positive,phrase,1,noticeable firming,2,11.8
+RoC,Derm Correxion Contour Cream,product,positive,phrase,2,neck chest,2,11.8
+RoC,Derm Correxion Contour Cream,product,positive,phrase,3,favorite neck,2,11.8
+RoC,Derm Correxion Contour Cream,product,negative,word,1,neck,3,33.3
+RoC,Derm Correxion Contour Cream,product,negative,word,2,doesn,3,33.3
+RoC,Derm Correxion Contour Cream,product,negative,word,3,didn,2,22.2
+RoC,Derm Correxion Contour Cream,product,negative,word,4,caused,2,22.2
+RoC,Derm Correxion Contour Cream,product,negative,word,5,burning,2,22.2
+RoC,Derm Correxion Fill + Treat Serum,product,all,word,1,lines,11,23.9
+RoC,Derm Correxion Fill + Treat Serum,product,all,word,2,wrinkles,6,13.0
+RoC,Derm Correxion Fill + Treat Serum,product,all,word,3,results,5,10.9
+RoC,Derm Correxion Fill + Treat Serum,product,all,word,4,treat,4,8.7
+RoC,Derm Correxion Fill + Treat Serum,product,all,word,5,weeks,4,8.7
+RoC,Derm Correxion Fill + Treat Serum,product,all,word,6,love,4,8.7
+RoC,Derm Correxion Fill + Treat Serum,product,all,word,7,works,4,8.7
+RoC,Derm Correxion Fill + Treat Serum,product,all,word,8,fine,4,8.7
+RoC,Derm Correxion Fill + Treat Serum,product,all,word,9,forehead,4,8.7
+RoC,Derm Correxion Fill + Treat Serum,product,all,word,10,difference,4,8.7
+RoC,Derm Correxion Fill + Treat Serum,product,all,word,11,best,4,8.7
+RoC,Derm Correxion Fill + Treat Serum,product,all,word,12,try,3,6.5
+RoC,Derm Correxion Fill + Treat Serum,product,all,word,13,tube,3,6.5
+RoC,Derm Correxion Fill + Treat Serum,product,all,word,14,work,3,6.5
+RoC,Derm Correxion Fill + Treat Serum,product,all,word,15,uses,3,6.5
+RoC,Derm Correxion Fill + Treat Serum,product,all,phrase,1,fine lines,4,8.7
+RoC,Derm Correxion Fill + Treat Serum,product,all,phrase,2,wrinkles best,2,4.3
+RoC,Derm Correxion Fill + Treat Serum,product,all,phrase,3,saw difference,2,4.3
+RoC,Derm Correxion Fill + Treat Serum,product,all,phrase,4,tube finished,2,4.3
+RoC,Derm Correxion Fill + Treat Serum,product,all,phrase,5,mouth forehead,2,4.3
+RoC,Derm Correxion Fill + Treat Serum,product,all,phrase,6,judge results,2,4.3
+RoC,Derm Correxion Fill + Treat Serum,product,all,phrase,7,doesn work,2,4.3
+RoC,Derm Correxion Fill + Treat Serum,product,all,phrase,8,diminishes wrinkles,2,4.3
+RoC,Derm Correxion Fill + Treat Serum,product,positive,word,1,lines,9,28.1
+RoC,Derm Correxion Fill + Treat Serum,product,positive,word,2,wrinkles,5,15.6
+RoC,Derm Correxion Fill + Treat Serum,product,positive,word,3,results,4,12.5
+RoC,Derm Correxion Fill + Treat Serum,product,positive,word,4,treat,4,12.5
+RoC,Derm Correxion Fill + Treat Serum,product,positive,word,5,love,4,12.5
+RoC,Derm Correxion Fill + Treat Serum,product,positive,word,6,forehead,4,12.5
+RoC,Derm Correxion Fill + Treat Serum,product,positive,word,7,smooth,3,9.4
+RoC,Derm Correxion Fill + Treat Serum,product,positive,word,8,works,3,9.4
+RoC,Derm Correxion Fill + Treat Serum,product,positive,word,9,fine,3,9.4
+RoC,Derm Correxion Fill + Treat Serum,product,positive,word,10,best,3,9.4
+RoC,Derm Correxion Fill + Treat Serum,product,positive,word,11,uses,3,9.4
+RoC,Derm Correxion Fill + Treat Serum,product,positive,word,12,great,3,9.4
+RoC,Derm Correxion Fill + Treat Serum,product,positive,word,13,loves,3,9.4
+RoC,Derm Correxion Fill + Treat Serum,product,positive,word,14,try,2,6.2
+RoC,Derm Correxion Fill + Treat Serum,product,positive,word,15,tried,2,6.2
+RoC,Derm Correxion Fill + Treat Serum,product,positive,phrase,1,fine lines,3,9.4
+RoC,Derm Correxion Fill + Treat Serum,product,positive,phrase,2,wrinkles best,2,6.2
+RoC,Derm Correxion Fill + Treat Serum,product,positive,phrase,3,mouth forehead,2,6.2
+RoC,Derm Correxion Fill + Treat Serum,product,positive,phrase,4,diminishes wrinkles,2,6.2
+RoC,Derm Correxion Fill + Treat Serum,product,negative,word,1,work,3,33.3
+RoC,Derm Correxion Fill + Treat Serum,product,negative,word,2,difference,3,33.3
+RoC,Derm Correxion Fill + Treat Serum,product,negative,word,3,doesn,2,22.2
+RoC,Derm Correxion Fill + Treat Serum,product,negative,phrase,1,doesn work,2,22.2
+RoC,Derm Correxion Firming Serum Stick,product,all,word,1,neck,17,18.1
+RoC,Derm Correxion Firming Serum Stick,product,all,word,2,love,15,16.0
+RoC,Derm Correxion Firming Serum Stick,product,all,word,3,stick,14,14.9
+RoC,Derm Correxion Firming Serum Stick,product,all,word,4,firming,10,10.6
+RoC,Derm Correxion Firming Serum Stick,product,all,word,5,great,10,10.6
+RoC,Derm Correxion Firming Serum Stick,product,all,word,6,try,7,7.4
+RoC,Derm Correxion Firming Serum Stick,product,all,word,7,works,7,7.4
+RoC,Derm Correxion Firming Serum Stick,product,all,word,8,difference,7,7.4
+RoC,Derm Correxion Firming Serum Stick,product,all,word,9,easy,6,6.4
+RoC,Derm Correxion Firming Serum Stick,product,all,word,10,results,6,6.4
+RoC,Derm Correxion Firming Serum Stick,product,all,word,11,months,6,6.4
+RoC,Derm Correxion Firming Serum Stick,product,all,word,12,good,5,5.3
+RoC,Derm Correxion Firming Serum Stick,product,all,word,13,change,5,5.3
+RoC,Derm Correxion Firming Serum Stick,product,all,word,14,new,5,5.3
+RoC,Derm Correxion Firming Serum Stick,product,all,word,15,looks,5,5.3
+RoC,Derm Correxion Firming Serum Stick,product,all,phrase,1,firming stick,8,8.5
+RoC,Derm Correxion Firming Serum Stick,product,all,phrase,2,waste money,2,2.1
+RoC,Derm Correxion Firming Serum Stick,product,all,phrase,3,works great,2,2.1
+RoC,Derm Correxion Firming Serum Stick,product,all,phrase,4,stick loves,2,2.1
+RoC,Derm Correxion Firming Serum Stick,product,all,phrase,5,second purchase,2,2.1
+RoC,Derm Correxion Firming Serum Stick,product,all,phrase,6,neck looks,2,2.1
+RoC,Derm Correxion Firming Serum Stick,product,all,phrase,7,need try,2,2.1
+RoC,Derm Correxion Firming Serum Stick,product,all,phrase,8,months highly,2,2.1
+RoC,Derm Correxion Firming Serum Stick,product,all,phrase,9,love try,2,2.1
+RoC,Derm Correxion Firming Serum Stick,product,all,phrase,10,love stuff,2,2.1
+RoC,Derm Correxion Firming Serum Stick,product,all,phrase,11,months highly recommends,2,2.1
+RoC,Derm Correxion Firming Serum Stick,product,all,phrase,12,looks better,2,2.1
+RoC,Derm Correxion Firming Serum Stick,product,all,phrase,13,highly recommends,2,2.1
+RoC,Derm Correxion Firming Serum Stick,product,all,phrase,14,fruit extracts,2,2.1
+RoC,Derm Correxion Firming Serum Stick,product,all,phrase,15,great neck,2,2.1
+RoC,Derm Correxion Firming Serum Stick,product,positive,word,1,neck,15,20.8
+RoC,Derm Correxion Firming Serum Stick,product,positive,word,2,love,15,20.8
+RoC,Derm Correxion Firming Serum Stick,product,positive,word,3,stick,12,16.7
+RoC,Derm Correxion Firming Serum Stick,product,positive,word,4,great,10,13.9
+RoC,Derm Correxion Firming Serum Stick,product,positive,word,5,firming,8,11.1
+RoC,Derm Correxion Firming Serum Stick,product,positive,word,6,works,7,9.7
+RoC,Derm Correxion Firming Serum Stick,product,positive,word,7,try,7,9.7
+RoC,Derm Correxion Firming Serum Stick,product,positive,word,8,months,6,8.3
+RoC,Derm Correxion Firming Serum Stick,product,positive,word,9,easy,6,8.3
+RoC,Derm Correxion Firming Serum Stick,product,positive,word,10,difference,5,6.9
+RoC,Derm Correxion Firming Serum Stick,product,positive,word,11,looks,5,6.9
+RoC,Derm Correxion Firming Serum Stick,product,positive,word,12,results,4,5.6
+RoC,Derm Correxion Firming Serum Stick,product,positive,word,13,loves,4,5.6
+RoC,Derm Correxion Firming Serum Stick,product,positive,word,14,need,4,5.6
+RoC,Derm Correxion Firming Serum Stick,product,positive,word,15,look,4,5.6
+RoC,Derm Correxion Firming Serum Stick,product,positive,phrase,1,firming stick,7,9.7
+RoC,Derm Correxion Firming Serum Stick,product,positive,phrase,2,works great,2,2.8
+RoC,Derm Correxion Firming Serum Stick,product,positive,phrase,3,second purchase,2,2.8
+RoC,Derm Correxion Firming Serum Stick,product,positive,phrase,4,need try,2,2.8
+RoC,Derm Correxion Firming Serum Stick,product,positive,phrase,5,neck looks,2,2.8
+RoC,Derm Correxion Firming Serum Stick,product,positive,phrase,6,stick loves,2,2.8
+RoC,Derm Correxion Firming Serum Stick,product,positive,phrase,7,months highly recommends,2,2.8
+RoC,Derm Correxion Firming Serum Stick,product,positive,phrase,8,months highly,2,2.8
+RoC,Derm Correxion Firming Serum Stick,product,positive,phrase,9,love stuff,2,2.8
+RoC,Derm Correxion Firming Serum Stick,product,positive,phrase,10,love try,2,2.8
+RoC,Derm Correxion Firming Serum Stick,product,positive,phrase,11,looks better,2,2.8
+RoC,Derm Correxion Firming Serum Stick,product,positive,phrase,12,highly recommends,2,2.8
+RoC,Derm Correxion Firming Serum Stick,product,positive,phrase,13,great neck,2,2.8
+RoC,Derm Correxion Firming Serum Stick,product,positive,phrase,14,firming stick loves,2,2.8
+RoC,Derm Correxion Firming Serum Stick,product,negative,word,1,change,5,25.0
+RoC,Derm Correxion Firming Serum Stick,product,negative,word,2,did,3,15.0
+RoC,Derm Correxion Firming Serum Stick,product,negative,word,3,waste,2,10.0
+RoC,Derm Correxion Firming Serum Stick,product,negative,word,4,uses,2,10.0
+RoC,Derm Correxion Firming Serum Stick,product,negative,word,5,work,2,10.0
+RoC,Derm Correxion Firming Serum Stick,product,negative,word,6,weeks,2,10.0
+RoC,Derm Correxion Firming Serum Stick,product,negative,word,7,sticky,2,10.0
+RoC,Derm Correxion Firming Serum Stick,product,negative,word,8,swelling,2,10.0
+RoC,Derm Correxion Firming Serum Stick,product,negative,word,9,results,2,10.0
+RoC,Derm Correxion Firming Serum Stick,product,negative,word,10,reports,2,10.0
+RoC,Derm Correxion Firming Serum Stick,product,negative,word,11,fruit,2,10.0
+RoC,Derm Correxion Firming Serum Stick,product,negative,word,12,firming,2,10.0
+RoC,Derm Correxion Firming Serum Stick,product,negative,word,13,neck,2,10.0
+RoC,Derm Correxion Firming Serum Stick,product,negative,word,14,money,2,10.0
+RoC,Derm Correxion Firming Serum Stick,product,negative,word,15,don,2,10.0
+RoC,Derm Correxion Firming Serum Stick,product,negative,phrase,1,waste money,2,10.0
+RoC,Derm Correxion Firming Serum Stick,product,negative,phrase,2,fruit extracts,2,10.0
+RoC,Derm Correxion Firming Serum Stick,product,negative,phrase,3,chemical burn,2,10.0
+RoC,Derm Correxion Firming Serum Stick,product,negative,phrase,4,change buy,2,10.0
+RoC,Derm Correxion Firming Serum Stick,product,negative,phrase,5,brand did,2,10.0
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,all,word,1,moisturiser,6,24.0
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,all,word,2,daily,5,20.0
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,all,word,3,moisturizer,5,20.0
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,all,word,4,sunscreen,4,16.0
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,all,word,5,uses,4,16.0
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,all,word,6,works,4,16.0
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,all,word,7,burned,3,12.0
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,all,word,8,light,3,12.0
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,all,word,9,years,3,12.0
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,all,word,10,need,2,8.0
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,all,word,11,recommend,2,8.0
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,all,word,12,wrinkle,2,8.0
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,all,word,13,wrinkles,2,8.0
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,all,word,14,look,2,8.0
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,all,word,15,likes,2,8.0
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,all,phrase,1,uses daily,2,8.0
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,all,phrase,2,great uses,2,8.0
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,all,phrase,3,daily moisturiser,2,8.0
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,positive,word,1,daily,5,27.8
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,positive,word,2,moisturiser,5,27.8
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,positive,word,3,moisturizer,4,22.2
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,positive,word,4,sunscreen,4,22.2
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,positive,word,5,uses,3,16.7
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,positive,word,6,years,3,16.7
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,positive,word,7,light,3,16.7
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,positive,word,8,works,3,16.7
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,positive,word,9,wrinkles,2,11.1
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,positive,word,10,wrinkle,2,11.1
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,positive,word,11,love,2,11.1
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,positive,word,12,loves,2,11.1
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,positive,word,13,excellent,2,11.1
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,positive,word,14,great,2,11.1
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,positive,word,15,easy,2,11.1
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,positive,phrase,1,uses daily,2,11.1
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,positive,phrase,2,great uses,2,11.1
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,positive,phrase,3,daily moisturiser,2,11.1
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,product,negative,word,1,burned,3,50.0
+RoC,Retinol Correxion Deep Wrinkle Filler,product,all,word,1,lines,6,26.1
+RoC,Retinol Correxion Deep Wrinkle Filler,product,all,word,2,wrinkles,4,17.4
+RoC,Retinol Correxion Deep Wrinkle Filler,product,all,word,3,fine,4,17.4
+RoC,Retinol Correxion Deep Wrinkle Filler,product,all,word,4,deep,4,17.4
+RoC,Retinol Correxion Deep Wrinkle Filler,product,all,word,5,feels,3,13.0
+RoC,Retinol Correxion Deep Wrinkle Filler,product,all,word,6,work,3,13.0
+RoC,Retinol Correxion Deep Wrinkle Filler,product,all,word,7,works,3,13.0
+RoC,Retinol Correxion Deep Wrinkle Filler,product,all,word,8,months,3,13.0
+RoC,Retinol Correxion Deep Wrinkle Filler,product,all,word,9,good,3,13.0
+RoC,Retinol Correxion Deep Wrinkle Filler,product,all,word,10,did,3,13.0
+RoC,Retinol Correxion Deep Wrinkle Filler,product,all,word,11,money,3,13.0
+RoC,Retinol Correxion Deep Wrinkle Filler,product,all,word,12,great,3,13.0
+RoC,Retinol Correxion Deep Wrinkle Filler,product,all,word,13,wrinkle,2,8.7
+RoC,Retinol Correxion Deep Wrinkle Filler,product,all,word,14,got,2,8.7
+RoC,Retinol Correxion Deep Wrinkle Filler,product,all,word,15,under-eye,2,8.7
+RoC,Retinol Correxion Deep Wrinkle Filler,product,all,phrase,1,fine lines,3,13.0
+RoC,Retinol Correxion Deep Wrinkle Filler,product,all,phrase,2,deep wrinkles,3,13.0
+RoC,Retinol Correxion Deep Wrinkle Filler,product,all,phrase,3,feels great,2,8.7
+RoC,Retinol Correxion Deep Wrinkle Filler,product,all,phrase,4,did work,2,8.7
+RoC,Retinol Correxion Deep Wrinkle Filler,product,positive,word,1,lines,4,40.0
+RoC,Retinol Correxion Deep Wrinkle Filler,product,positive,word,2,works,3,30.0
+RoC,Retinol Correxion Deep Wrinkle Filler,product,positive,word,3,good,3,30.0
+RoC,Retinol Correxion Deep Wrinkle Filler,product,positive,word,4,great,2,20.0
+RoC,Retinol Correxion Deep Wrinkle Filler,product,positive,word,5,fine,2,20.0
+RoC,Retinol Correxion Deep Wrinkle Filler,product,positive,word,6,feels,2,20.0
+RoC,Retinol Correxion Deep Wrinkle Filler,product,positive,word,7,deep,2,20.0
+RoC,Retinol Correxion Deep Wrinkle Filler,product,positive,phrase,1,fine lines,2,20.0
+RoC,Retinol Correxion Deep Wrinkle Filler,product,negative,word,1,wrinkles,3,27.3
+RoC,Retinol Correxion Deep Wrinkle Filler,product,negative,word,2,work,3,27.3
+RoC,Retinol Correxion Deep Wrinkle Filler,product,negative,word,3,months,3,27.3
+RoC,Retinol Correxion Deep Wrinkle Filler,product,negative,word,4,did,3,27.3
+RoC,Retinol Correxion Deep Wrinkle Filler,product,negative,word,5,under-eye,2,18.2
+RoC,Retinol Correxion Deep Wrinkle Filler,product,negative,word,6,improvement,2,18.2
+RoC,Retinol Correxion Deep Wrinkle Filler,product,negative,word,7,money,2,18.2
+RoC,Retinol Correxion Deep Wrinkle Filler,product,negative,word,8,effect,2,18.2
+RoC,Retinol Correxion Deep Wrinkle Filler,product,negative,word,9,deep,2,18.2
+RoC,Retinol Correxion Deep Wrinkle Filler,product,negative,word,10,day,2,18.2
+RoC,Retinol Correxion Deep Wrinkle Filler,product,negative,word,11,change,2,18.2
+RoC,Retinol Correxion Deep Wrinkle Filler,product,negative,phrase,1,did work,2,18.2
+RoC,Retinol Correxion Deep Wrinkle Filler,product,negative,phrase,2,deep wrinkles,2,18.2
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,all,word,1,night,9,20.9
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,all,word,2,works,7,16.3
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,all,word,3,wrinkle,7,16.3
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,all,word,4,great,7,16.3
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,all,word,5,deep,7,16.3
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,all,word,6,love,6,14.0
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,all,word,7,eye,5,11.6
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,all,word,8,wrinkles,5,11.6
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,all,word,9,free,5,11.6
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,all,word,10,difference,5,11.6
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,all,word,11,years,5,11.6
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,all,word,12,good,5,11.6
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,all,word,13,soft,4,9.3
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,all,word,14,sample,4,9.3
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,all,word,15,fragrance,4,9.3
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,all,phrase,1,deep wrinkle,5,11.6
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,all,phrase,2,night years,3,7.0
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,all,phrase,3,wrinkle night,3,7.0
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,all,phrase,4,deep wrinkle night,3,7.0
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,all,phrase,5,free sample,3,7.0
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,all,phrase,6,visible difference,2,4.7
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,all,phrase,7,night free,2,4.7
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,all,phrase,8,go-to night,2,4.7
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,all,phrase,9,go-to night years,2,4.7
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,all,phrase,10,little goes,2,4.7
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,all,phrase,11,dual eye,2,4.7
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,positive,word,1,night,9,28.1
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,positive,word,2,works,7,21.9
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,positive,word,3,great,6,18.8
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,positive,word,4,deep,6,18.8
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,positive,word,5,wrinkle,6,18.8
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,positive,word,6,years,5,15.6
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,positive,word,7,good,5,15.6
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,positive,word,8,free,5,15.6
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,positive,word,9,love,5,15.6
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,positive,word,10,sample,4,12.5
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,positive,word,11,eye,4,12.5
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,positive,word,12,days,3,9.4
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,positive,word,13,wrinkles,3,9.4
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,positive,word,14,weeks,3,9.4
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,positive,word,15,improved,3,9.4
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,positive,phrase,1,deep wrinkle,5,15.6
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,positive,phrase,2,wrinkle night,3,9.4
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,positive,phrase,3,night years,3,9.4
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,positive,phrase,4,free sample,3,9.4
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,positive,phrase,5,deep wrinkle night,3,9.4
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,positive,phrase,6,night free,2,6.2
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,positive,phrase,7,go-to night,2,6.2
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,positive,phrase,8,go-to night years,2,6.2
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,positive,phrase,9,little goes,2,6.2
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,positive,phrase,10,dual eye,2,6.2
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,negative,word,1,fragrance,3,30.0
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,negative,word,2,months,3,30.0
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,negative,word,3,wrinkles,2,20.0
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,negative,word,4,sales,2,20.0
+RoC,Retinol Correxion Deep Wrinkle Night Cream,product,negative,word,5,smell,2,20.0
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,all,word,1,great,10,17.9
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,all,word,2,love,8,14.3
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,all,word,3,night,7,12.5
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,all,word,4,wrinkles,6,10.7
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,all,word,5,looks,6,10.7
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,all,word,6,works,5,8.9
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,all,word,7,feels,5,8.9
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,all,word,8,good,5,8.9
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,all,word,9,soft,5,8.9
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,all,word,10,hydrating,4,7.1
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,all,word,11,hydrated,4,7.1
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,all,word,12,free,4,7.1
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,all,word,13,lines,4,7.1
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,all,word,14,wrinkle,4,7.1
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,all,word,15,excellent,4,7.1
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,all,phrase,1,fine lines,3,5.4
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,all,phrase,2,wrinkle improvement,2,3.6
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,all,phrase,3,perfect night,2,3.6
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,all,phrase,4,long way,2,3.6
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,all,phrase,5,little goes,2,3.6
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,all,phrase,6,little goes long,2,3.6
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,all,phrase,7,goes long way,2,3.6
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,all,phrase,8,goes long,2,3.6
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,all,phrase,9,free sample,2,3.6
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,all,phrase,10,big difference,2,3.6
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,positive,word,1,great,10,22.2
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,positive,word,2,love,8,17.8
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,positive,word,3,wrinkles,6,13.3
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,positive,word,4,looks,6,13.3
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,positive,word,5,soft,5,11.1
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,positive,word,6,works,5,11.1
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,positive,word,7,good,5,11.1
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,positive,word,8,night,5,11.1
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,positive,word,9,rich,4,8.9
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,positive,word,10,smoother,4,8.9
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,positive,word,11,feels,4,8.9
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,positive,word,12,free,4,8.9
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,positive,word,13,hydrated,4,8.9
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,positive,word,14,hydrating,4,8.9
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,positive,word,15,excellent,4,8.9
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,positive,phrase,1,fine lines,3,6.7
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,positive,phrase,2,perfect night,2,4.4
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,positive,phrase,3,long way,2,4.4
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,positive,phrase,4,little goes,2,4.4
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,positive,phrase,5,little goes long,2,4.4
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,positive,phrase,6,goes long way,2,4.4
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,positive,phrase,7,goes long,2,4.4
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,positive,phrase,8,free sample,2,4.4
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,positive,phrase,9,big difference,2,4.4
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,negative,word,1,wrong,2,22.2
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,negative,word,2,night,2,22.2
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,product,negative,word,3,bad,2,22.2
+RoC,Retinol Correxion Deep Wrinkle Serum,product,all,word,1,smell,7,17.5
+RoC,Retinol Correxion Deep Wrinkle Serum,product,all,word,2,formula,7,17.5
+RoC,Retinol Correxion Deep Wrinkle Serum,product,all,word,3,new,6,15.0
+RoC,Retinol Correxion Deep Wrinkle Serum,product,all,word,4,changed,5,12.5
+RoC,Retinol Correxion Deep Wrinkle Serum,product,all,word,5,packaging,4,10.0
+RoC,Retinol Correxion Deep Wrinkle Serum,product,all,word,6,wrinkles,4,10.0
+RoC,Retinol Correxion Deep Wrinkle Serum,product,all,word,7,does,4,10.0
+RoC,Retinol Correxion Deep Wrinkle Serum,product,all,word,8,dry,4,10.0
+RoC,Retinol Correxion Deep Wrinkle Serum,product,all,word,9,love,4,10.0
+RoC,Retinol Correxion Deep Wrinkle Serum,product,all,word,10,oily,3,7.5
+RoC,Retinol Correxion Deep Wrinkle Serum,product,all,word,11,soft,3,7.5
+RoC,Retinol Correxion Deep Wrinkle Serum,product,all,word,12,smells,3,7.5
+RoC,Retinol Correxion Deep Wrinkle Serum,product,all,word,13,reviews,3,7.5
+RoC,Retinol Correxion Deep Wrinkle Serum,product,all,word,14,feels,3,7.5
+RoC,Retinol Correxion Deep Wrinkle Serum,product,all,word,15,good,3,7.5
+RoC,Retinol Correxion Deep Wrinkle Serum,product,all,phrase,1,new formula,3,7.5
+RoC,Retinol Correxion Deep Wrinkle Serum,product,all,phrase,2,red dry,2,5.0
+RoC,Retinol Correxion Deep Wrinkle Serum,product,all,phrase,3,new packaging formula,2,5.0
+RoC,Retinol Correxion Deep Wrinkle Serum,product,all,phrase,4,packaging formula,2,5.0
+RoC,Retinol Correxion Deep Wrinkle Serum,product,all,phrase,5,new packaging,2,5.0
+RoC,Retinol Correxion Deep Wrinkle Serum,product,all,phrase,6,long-time changed,2,5.0
+RoC,Retinol Correxion Deep Wrinkle Serum,product,all,phrase,7,formula changed,2,5.0
+RoC,Retinol Correxion Deep Wrinkle Serum,product,all,phrase,8,fine lines,2,5.0
+RoC,Retinol Correxion Deep Wrinkle Serum,product,positive,word,1,wrinkles,4,25.0
+RoC,Retinol Correxion Deep Wrinkle Serum,product,positive,word,2,soft,3,18.8
+RoC,Retinol Correxion Deep Wrinkle Serum,product,positive,word,3,good,3,18.8
+RoC,Retinol Correxion Deep Wrinkle Serum,product,positive,word,4,work,2,12.5
+RoC,Retinol Correxion Deep Wrinkle Serum,product,positive,word,5,love,2,12.5
+RoC,Retinol Correxion Deep Wrinkle Serum,product,positive,word,6,smooth,2,12.5
+RoC,Retinol Correxion Deep Wrinkle Serum,product,positive,word,7,lines,2,12.5
+RoC,Retinol Correxion Deep Wrinkle Serum,product,positive,word,8,light,2,12.5
+RoC,Retinol Correxion Deep Wrinkle Serum,product,positive,word,9,irritate,2,12.5
+RoC,Retinol Correxion Deep Wrinkle Serum,product,positive,word,10,great,2,12.5
+RoC,Retinol Correxion Deep Wrinkle Serum,product,positive,word,11,fine,2,12.5
+RoC,Retinol Correxion Deep Wrinkle Serum,product,positive,word,12,effective,2,12.5
+RoC,Retinol Correxion Deep Wrinkle Serum,product,positive,word,13,does,2,12.5
+RoC,Retinol Correxion Deep Wrinkle Serum,product,positive,word,14,best,2,12.5
+RoC,Retinol Correxion Deep Wrinkle Serum,product,positive,phrase,1,fine lines,2,12.5
+RoC,Retinol Correxion Deep Wrinkle Serum,product,negative,word,1,formula,6,33.3
+RoC,Retinol Correxion Deep Wrinkle Serum,product,negative,word,2,new,5,27.8
+RoC,Retinol Correxion Deep Wrinkle Serum,product,negative,word,3,changed,4,22.2
+RoC,Retinol Correxion Deep Wrinkle Serum,product,negative,word,4,smell,3,16.7
+RoC,Retinol Correxion Deep Wrinkle Serum,product,negative,word,5,dry,3,16.7
+RoC,Retinol Correxion Deep Wrinkle Serum,product,negative,word,6,packaging,3,16.7
+RoC,Retinol Correxion Deep Wrinkle Serum,product,negative,word,7,white,2,11.1
+RoC,Retinol Correxion Deep Wrinkle Serum,product,negative,word,8,reviews,2,11.1
+RoC,Retinol Correxion Deep Wrinkle Serum,product,negative,word,9,return,2,11.1
+RoC,Retinol Correxion Deep Wrinkle Serum,product,negative,word,10,painful,2,11.1
+RoC,Retinol Correxion Deep Wrinkle Serum,product,negative,word,11,previous,2,11.1
+RoC,Retinol Correxion Deep Wrinkle Serum,product,negative,word,12,red,2,11.1
+RoC,Retinol Correxion Deep Wrinkle Serum,product,negative,word,13,long-time,2,11.1
+RoC,Retinol Correxion Deep Wrinkle Serum,product,negative,word,14,neck,2,11.1
+RoC,Retinol Correxion Deep Wrinkle Serum,product,negative,word,15,oily,2,11.1
+RoC,Retinol Correxion Deep Wrinkle Serum,product,negative,phrase,1,new formula,3,16.7
+RoC,Retinol Correxion Deep Wrinkle Serum,product,negative,phrase,2,red dry,2,11.1
+RoC,Retinol Correxion Deep Wrinkle Serum,product,negative,phrase,3,packaging formula,2,11.1
+RoC,Retinol Correxion Deep Wrinkle Serum,product,negative,phrase,4,new packaging formula,2,11.1
+RoC,Retinol Correxion Deep Wrinkle Serum,product,negative,phrase,5,new packaging,2,11.1
+RoC,Retinol Correxion Deep Wrinkle Serum,product,negative,phrase,6,formula changed,2,11.1
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,all,word,1,years,6,19.4
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,all,word,2,love,6,19.4
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,all,word,3,younger,4,12.9
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,all,word,4,great,4,12.9
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,all,word,5,works,4,12.9
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,all,word,6,soft,3,9.7
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,all,word,7,results,3,9.7
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,all,word,8,months,3,9.7
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,all,word,9,recommend,2,6.5
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,all,word,10,sensitive,2,6.5
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,all,word,11,smells,2,6.5
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,all,word,12,past,2,6.5
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,all,word,13,price,2,6.5
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,all,word,14,lines,2,6.5
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,all,word,15,month,2,6.5
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,all,phrase,1,works years,2,6.5
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,all,phrase,2,highly recommend,2,6.5
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,positive,word,1,younger,4,20.0
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,positive,word,2,years,4,20.0
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,positive,word,3,works,4,20.0
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,positive,word,4,love,4,20.0
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,positive,word,5,great,4,20.0
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,positive,word,6,results,3,15.0
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,positive,word,7,soft,3,15.0
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,positive,word,8,recommend,2,10.0
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,positive,word,9,price,2,10.0
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,positive,word,10,months,2,10.0
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,positive,word,11,sensitive,2,10.0
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,positive,word,12,lines,2,10.0
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,positive,word,13,light,2,10.0
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,positive,word,14,layers,2,10.0
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,positive,word,15,highly,2,10.0
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,positive,phrase,1,works years,2,10.0
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,positive,phrase,2,highly recommend,2,10.0
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,negative,word,1,smells,2,22.2
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,negative,word,2,past,2,22.2
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,negative,word,3,month,2,22.2
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,negative,word,4,dried,2,22.2
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,product,negative,word,5,caused,2,22.2
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,all,word,1,love,7,16.7
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,all,word,2,capsule,6,14.3
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,all,word,3,feels,5,11.9
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,all,word,4,great,5,11.9
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,all,word,5,uses,4,9.5
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,all,word,6,night,4,9.5
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,all,word,7,lines,4,9.5
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,all,word,8,capsules,4,9.5
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,all,word,9,easy,4,9.5
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,all,word,10,amazing,3,7.1
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,all,word,11,couple,3,7.1
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,all,word,12,dose,3,7.1
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,all,word,13,loves,3,7.1
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,all,word,14,nightly,3,7.1
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,all,word,15,smoother,3,7.1
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,all,phrase,1,night capsules,3,7.1
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,all,phrase,2,real deal,2,4.8
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,all,phrase,3,line smoothing,2,4.8
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,all,phrase,4,fine lines,2,4.8
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,all,phrase,5,covers neck,2,4.8
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,positive,word,1,capsule,6,16.2
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,positive,word,2,love,6,16.2
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,positive,word,3,great,5,13.5
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,positive,word,4,night,4,10.8
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,positive,word,5,uses,4,10.8
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,positive,word,6,easy,4,10.8
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,positive,word,7,capsules,4,10.8
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,positive,word,8,feels,4,10.8
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,positive,word,9,nightly,3,8.1
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,positive,word,10,years,3,8.1
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,positive,word,11,smoother,3,8.1
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,positive,word,12,couple,3,8.1
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,positive,word,13,dose,3,8.1
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,positive,word,14,loves,3,8.1
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,positive,word,15,neck,3,8.1
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,positive,phrase,1,night capsules,3,8.1
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,positive,phrase,2,real deal,2,5.4
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,positive,phrase,3,line smoothing,2,5.4
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,positive,phrase,4,fine lines,2,5.4
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,positive,phrase,5,covers neck,2,5.4
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,negative,word,1,returned,2,50.0
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,product,negative,word,2,days,2,50.0
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,all,word,1,love,10,15.4
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,all,word,2,lines,8,12.3
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,all,word,3,free,8,12.3
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,all,word,4,try,7,10.8
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,all,word,5,new,6,9.2
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,all,word,6,looks,6,9.2
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,all,word,7,smooth,6,9.2
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,all,word,8,good,6,9.2
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,all,word,9,lightweight,6,9.2
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,all,word,10,triple,6,9.2
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,all,word,11,texture,5,7.7
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,all,word,12,wait,4,6.2
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,all,word,13,week,4,6.2
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,all,word,14,weeks,4,6.2
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,all,word,15,smoother,4,6.2
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,all,phrase,1,new triple,5,7.7
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,all,phrase,2,wait try,4,6.2
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,all,phrase,3,fine lines,4,6.2
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,all,phrase,4,vine free,3,4.6
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,all,phrase,5,amazon vine,3,4.6
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,all,phrase,6,amazon vine free,3,4.6
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,all,phrase,7,far good,3,4.6
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,all,phrase,8,sounds amazing,2,3.1
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,all,phrase,9,need try,2,3.1
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,all,phrase,10,looks smoother,2,3.1
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,all,phrase,11,game changer,2,3.1
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,all,phrase,12,highly recommend,2,3.1
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,all,phrase,13,lightweight non-greasy,2,3.1
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,all,phrase,14,lines noticeable,2,3.1
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,all,phrase,15,feels nice,2,3.1
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,positive,word,1,love,10,17.9
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,positive,word,2,free,8,14.3
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,positive,word,3,lines,7,12.5
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,positive,word,4,try,7,12.5
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,positive,word,5,triple,6,10.7
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,positive,word,6,smooth,6,10.7
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,positive,word,7,lightweight,6,10.7
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,positive,word,8,good,6,10.7
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,positive,word,9,looks,6,10.7
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,positive,word,10,new,6,10.7
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,positive,word,11,pdrn,4,7.1
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,positive,word,12,easy,4,7.1
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,positive,word,13,amazing,4,7.1
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,positive,word,14,fine,4,7.1
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,positive,word,15,texture,4,7.1
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,positive,phrase,1,new triple,5,8.9
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,positive,phrase,2,wait try,4,7.1
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,positive,phrase,3,fine lines,4,7.1
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,positive,phrase,4,amazon vine,3,5.4
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,positive,phrase,5,vine free,3,5.4
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,positive,phrase,6,far good,3,5.4
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,positive,phrase,7,amazon vine free,3,5.4
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,positive,phrase,8,sounds amazing,2,3.6
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,positive,phrase,9,need try,2,3.6
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,positive,phrase,10,highly recommend,2,3.6
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,positive,phrase,11,lightweight non-greasy,2,3.6
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,positive,phrase,12,lines noticeable,2,3.6
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,positive,phrase,13,looks smoother,2,3.6
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,positive,phrase,14,free pinchme,2,3.6
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,positive,phrase,15,free sample,2,3.6
+RoC,Retinol Correxion Line Smoothing Triple Serum,product,negative,word,1,needing,2,28.6
+The Ordinary,Retinol 0.2% in Squalane,product,all,word,1,weeks,3,21.4
+The Ordinary,Retinol 0.2% in Squalane,product,all,word,2,great,3,21.4
+The Ordinary,Retinol 0.2% in Squalane,product,all,word,3,dryness,3,21.4
+The Ordinary,Retinol 0.2% in Squalane,product,all,word,4,brand,3,21.4
+The Ordinary,Retinol 0.2% in Squalane,product,all,word,5,texture,2,14.3
+The Ordinary,Retinol 0.2% in Squalane,product,all,word,6,works,2,14.3
+The Ordinary,Retinol 0.2% in Squalane,product,all,word,7,scarring,2,14.3
+The Ordinary,Retinol 0.2% in Squalane,product,all,word,8,sensitive,2,14.3
+The Ordinary,Retinol 0.2% in Squalane,product,all,word,9,smoother,2,14.3
+The Ordinary,Retinol 0.2% in Squalane,product,all,word,10,months,2,14.3
+The Ordinary,Retinol 0.2% in Squalane,product,all,word,11,improvement,2,14.3
+The Ordinary,Retinol 0.2% in Squalane,product,all,word,12,lines,2,14.3
+The Ordinary,Retinol 0.2% in Squalane,product,all,word,13,difference,2,14.3
+The Ordinary,Retinol 0.2% in Squalane,product,all,word,14,acne,2,14.3
+The Ordinary,Retinol 0.2% in Squalane,product,all,phrase,1,acne scarring,2,14.3
+The Ordinary,Retinol 0.2% in Squalane,product,positive,word,1,great,3,37.5
+The Ordinary,Retinol 0.2% in Squalane,product,positive,word,2,weeks,2,25.0
+The Ordinary,Retinol 0.2% in Squalane,product,positive,word,3,smoother,2,25.0
+The Ordinary,Retinol 0.2% in Squalane,product,positive,word,4,texture,2,25.0
+The Ordinary,Retinol 0.2% in Squalane,product,positive,word,5,sensitive,2,25.0
+The Ordinary,Retinol 0.2% in Squalane,product,positive,word,6,scarring,2,25.0
+The Ordinary,Retinol 0.2% in Squalane,product,positive,word,7,lines,2,25.0
+The Ordinary,Retinol 0.2% in Squalane,product,positive,word,8,improvement,2,25.0
+The Ordinary,Retinol 0.2% in Squalane,product,positive,word,9,dryness,2,25.0
+The Ordinary,Retinol 0.2% in Squalane,product,positive,word,10,difference,2,25.0
+The Ordinary,Retinol 0.2% in Squalane,product,positive,word,11,brand,2,25.0
+The Ordinary,Retinol 0.2% in Squalane,product,positive,word,12,acne,2,25.0
+The Ordinary,Retinol 0.2% in Squalane,product,positive,phrase,1,acne scarring,2,25.0
+The Ordinary,Retinol 0.2% in Squalane,product,negative,word,1,months,2,40.0
+The Ordinary,Retinol 0.3% Emulsion,product,all,word,1,gifted,15,34.1
+The Ordinary,Retinol 0.3% Emulsion,product,all,word,2,great,14,31.8
+The Ordinary,Retinol 0.3% Emulsion,product,all,word,3,gentle,8,18.2
+The Ordinary,Retinol 0.3% Emulsion,product,all,word,4,brand,8,18.2
+The Ordinary,Retinol 0.3% Emulsion,product,all,word,5,good,7,15.9
+The Ordinary,Retinol 0.3% Emulsion,product,all,word,6,dryness,6,13.6
+The Ordinary,Retinol 0.3% Emulsion,product,all,word,7,weeks,6,13.6
+The Ordinary,Retinol 0.3% Emulsion,product,all,word,8,texture,6,13.6
+The Ordinary,Retinol 0.3% Emulsion,product,all,word,9,lightweight,5,11.4
+The Ordinary,Retinol 0.3% Emulsion,product,all,word,10,loves,5,11.4
+The Ordinary,Retinol 0.3% Emulsion,product,all,word,11,easy,5,11.4
+The Ordinary,Retinol 0.3% Emulsion,product,all,word,12,love,5,11.4
+The Ordinary,Retinol 0.3% Emulsion,product,all,word,13,feels,5,11.4
+The Ordinary,Retinol 0.3% Emulsion,product,all,word,14,emulsion,5,11.4
+The Ordinary,Retinol 0.3% Emulsion,product,all,word,15,price,4,9.1
+The Ordinary,Retinol 0.3% Emulsion,product,all,phrase,1,good starting,3,6.8
+The Ordinary,Retinol 0.3% Emulsion,product,all,phrase,2,fine lines,3,6.8
+The Ordinary,Retinol 0.3% Emulsion,product,all,phrase,3,try gifted,2,4.5
+The Ordinary,Retinol 0.3% Emulsion,product,all,phrase,4,praises brand,2,4.5
+The Ordinary,Retinol 0.3% Emulsion,product,all,phrase,5,love gifted,2,4.5
+The Ordinary,Retinol 0.3% Emulsion,product,all,phrase,6,times weekly,2,4.5
+The Ordinary,Retinol 0.3% Emulsion,product,all,phrase,7,spreads easily,2,4.5
+The Ordinary,Retinol 0.3% Emulsion,product,all,phrase,8,great starter,2,4.5
+The Ordinary,Retinol 0.3% Emulsion,product,all,phrase,9,lines little,2,4.5
+The Ordinary,Retinol 0.3% Emulsion,product,all,phrase,10,gifted weeks,2,4.5
+The Ordinary,Retinol 0.3% Emulsion,product,all,phrase,11,fine lines little,2,4.5
+The Ordinary,Retinol 0.3% Emulsion,product,all,phrase,12,feels nice,2,4.5
+The Ordinary,Retinol 0.3% Emulsion,product,all,phrase,13,effective brand,2,4.5
+The Ordinary,Retinol 0.3% Emulsion,product,all,phrase,14,easy apply,2,4.5
+The Ordinary,Retinol 0.3% Emulsion,product,all,phrase,15,approved gifted,2,4.5
+The Ordinary,Retinol 0.3% Emulsion,product,positive,word,1,gifted,15,35.7
+The Ordinary,Retinol 0.3% Emulsion,product,positive,word,2,great,14,33.3
+The Ordinary,Retinol 0.3% Emulsion,product,positive,word,3,gentle,7,16.7
+The Ordinary,Retinol 0.3% Emulsion,product,positive,word,4,good,7,16.7
+The Ordinary,Retinol 0.3% Emulsion,product,positive,word,5,brand,7,16.7
+The Ordinary,Retinol 0.3% Emulsion,product,positive,word,6,weeks,6,14.3
+The Ordinary,Retinol 0.3% Emulsion,product,positive,word,7,dryness,6,14.3
+The Ordinary,Retinol 0.3% Emulsion,product,positive,word,8,texture,6,14.3
+The Ordinary,Retinol 0.3% Emulsion,product,positive,word,9,lightweight,5,11.9
+The Ordinary,Retinol 0.3% Emulsion,product,positive,word,10,love,5,11.9
+The Ordinary,Retinol 0.3% Emulsion,product,positive,word,11,easy,5,11.9
+The Ordinary,Retinol 0.3% Emulsion,product,positive,word,12,feels,5,11.9
+The Ordinary,Retinol 0.3% Emulsion,product,positive,word,13,loves,5,11.9
+The Ordinary,Retinol 0.3% Emulsion,product,positive,word,14,price,4,9.5
+The Ordinary,Retinol 0.3% Emulsion,product,positive,word,15,effective,4,9.5
+The Ordinary,Retinol 0.3% Emulsion,product,positive,phrase,1,good starting,3,7.1
+The Ordinary,Retinol 0.3% Emulsion,product,positive,phrase,2,fine lines,3,7.1
+The Ordinary,Retinol 0.3% Emulsion,product,positive,phrase,3,try gifted,2,4.8
+The Ordinary,Retinol 0.3% Emulsion,product,positive,phrase,4,praises brand,2,4.8
+The Ordinary,Retinol 0.3% Emulsion,product,positive,phrase,5,love gifted,2,4.8
+The Ordinary,Retinol 0.3% Emulsion,product,positive,phrase,6,times weekly,2,4.8
+The Ordinary,Retinol 0.3% Emulsion,product,positive,phrase,7,spreads easily,2,4.8
+The Ordinary,Retinol 0.3% Emulsion,product,positive,phrase,8,great starter,2,4.8
+The Ordinary,Retinol 0.3% Emulsion,product,positive,phrase,9,lines little,2,4.8
+The Ordinary,Retinol 0.3% Emulsion,product,positive,phrase,10,gifted weeks,2,4.8
+The Ordinary,Retinol 0.3% Emulsion,product,positive,phrase,11,fine lines little,2,4.8
+The Ordinary,Retinol 0.3% Emulsion,product,positive,phrase,12,feels nice,2,4.8
+The Ordinary,Retinol 0.3% Emulsion,product,positive,phrase,13,effective brand,2,4.8
+The Ordinary,Retinol 0.3% Emulsion,product,positive,phrase,14,easy apply,2,4.8
+The Ordinary,Retinol 0.3% Emulsion,product,positive,phrase,15,approved gifted,2,4.8
+The Ordinary,Retinol 0.5% in Squalane,product,all,word,1,good,12,34.3
+The Ordinary,Retinol 0.5% in Squalane,product,all,word,2,love,5,14.3
+The Ordinary,Retinol 0.5% in Squalane,product,all,word,3,fine,5,14.3
+The Ordinary,Retinol 0.5% in Squalane,product,all,word,4,lines,5,14.3
+The Ordinary,Retinol 0.5% in Squalane,product,all,word,5,soft,4,11.4
+The Ordinary,Retinol 0.5% in Squalane,product,all,word,6,squalane,4,11.4
+The Ordinary,Retinol 0.5% in Squalane,product,all,word,7,works,4,11.4
+The Ordinary,Retinol 0.5% in Squalane,product,all,word,8,feels,4,11.4
+The Ordinary,Retinol 0.5% in Squalane,product,all,word,9,looks,3,8.6
+The Ordinary,Retinol 0.5% in Squalane,product,all,word,10,greasy,3,8.6
+The Ordinary,Retinol 0.5% in Squalane,product,all,word,11,great,3,8.6
+The Ordinary,Retinol 0.5% in Squalane,product,all,word,12,retinoid,3,8.6
+The Ordinary,Retinol 0.5% in Squalane,product,all,word,13,buy,3,8.6
+The Ordinary,Retinol 0.5% in Squalane,product,all,word,14,weeks,3,8.6
+The Ordinary,Retinol 0.5% in Squalane,product,all,word,15,daily,3,8.6
+The Ordinary,Retinol 0.5% in Squalane,product,all,phrase,1,fine lines,4,11.4
+The Ordinary,Retinol 0.5% in Squalane,product,all,phrase,2,works good,2,5.7
+The Ordinary,Retinol 0.5% in Squalane,product,all,phrase,3,smell good,2,5.7
+The Ordinary,Retinol 0.5% in Squalane,product,all,phrase,4,good hydration,2,5.7
+The Ordinary,Retinol 0.5% in Squalane,product,positive,word,1,good,8,29.6
+The Ordinary,Retinol 0.5% in Squalane,product,positive,word,2,love,5,18.5
+The Ordinary,Retinol 0.5% in Squalane,product,positive,word,3,works,4,14.8
+The Ordinary,Retinol 0.5% in Squalane,product,positive,word,4,fine,4,14.8
+The Ordinary,Retinol 0.5% in Squalane,product,positive,word,5,lines,4,14.8
+The Ordinary,Retinol 0.5% in Squalane,product,positive,word,6,best,3,11.1
+The Ordinary,Retinol 0.5% in Squalane,product,positive,word,7,great,3,11.1
+The Ordinary,Retinol 0.5% in Squalane,product,positive,word,8,looks,3,11.1
+The Ordinary,Retinol 0.5% in Squalane,product,positive,word,9,buy,3,11.1
+The Ordinary,Retinol 0.5% in Squalane,product,positive,word,10,soft,3,11.1
+The Ordinary,Retinol 0.5% in Squalane,product,positive,word,11,weeks,2,7.4
+The Ordinary,Retinol 0.5% in Squalane,product,positive,word,12,recommends,2,7.4
+The Ordinary,Retinol 0.5% in Squalane,product,positive,word,13,short,2,7.4
+The Ordinary,Retinol 0.5% in Squalane,product,positive,word,14,smooth,2,7.4
+The Ordinary,Retinol 0.5% in Squalane,product,positive,word,15,spots,2,7.4
+The Ordinary,Retinol 0.5% in Squalane,product,positive,phrase,1,fine lines,3,11.1
+The Ordinary,Retinol 0.5% in Squalane,product,positive,phrase,2,works good,2,7.4
+The Ordinary,Retinol 0.5% in Squalane,product,negative,word,1,good,3,42.9
+The Ordinary,Retinol 0.5% in Squalane,product,negative,word,2,retinoid,2,28.6
+The Ordinary,Retinol 0.5% in Squalane,product,negative,word,3,squalane,2,28.6
+The Ordinary,Retinol 0.5% in Squalane,product,negative,word,4,repurchase,2,28.6
+The Ordinary,Retinol 0.5% in Squalane,product,negative,word,5,greasy,2,28.6
+The Ordinary,Retinol 0.5% in Squalane,product,negative,word,6,feels,2,28.6
+The Ordinary,Retinol 0.5% in Squalane,product,negative,word,7,dislikes,2,28.6
+The Ordinary,Retinol 1% in Squalane,product,all,word,1,good,8,18.6
+The Ordinary,Retinol 1% in Squalane,product,all,word,2,lines,8,18.6
+The Ordinary,Retinol 1% in Squalane,product,all,word,3,oily,7,16.3
+The Ordinary,Retinol 1% in Squalane,product,all,word,4,irritation,6,14.0
+The Ordinary,Retinol 1% in Squalane,product,all,word,5,feels,6,14.0
+The Ordinary,Retinol 1% in Squalane,product,all,word,6,brand,6,14.0
+The Ordinary,Retinol 1% in Squalane,product,all,word,7,week,5,11.6
+The Ordinary,Retinol 1% in Squalane,product,all,word,8,strong,5,11.6
+The Ordinary,Retinol 1% in Squalane,product,all,word,9,bottle,4,9.3
+The Ordinary,Retinol 1% in Squalane,product,all,word,10,months,4,9.3
+The Ordinary,Retinol 1% in Squalane,product,all,word,11,weeks,4,9.3
+The Ordinary,Retinol 1% in Squalane,product,all,word,12,fine,4,9.3
+The Ordinary,Retinol 1% in Squalane,product,all,word,13,look,3,7.0
+The Ordinary,Retinol 1% in Squalane,product,all,word,14,looks,3,7.0
+The Ordinary,Retinol 1% in Squalane,product,all,word,15,forehead,3,7.0
+The Ordinary,Retinol 1% in Squalane,product,all,phrase,1,fine lines,4,9.3
+The Ordinary,Retinol 1% in Squalane,product,all,phrase,2,highly recommends,3,7.0
+The Ordinary,Retinol 1% in Squalane,product,all,phrase,3,completely transformed,2,4.7
+The Ordinary,Retinol 1% in Squalane,product,all,phrase,4,big improvement,2,4.7
+The Ordinary,Retinol 1% in Squalane,product,positive,word,1,lines,7,31.8
+The Ordinary,Retinol 1% in Squalane,product,positive,word,2,good,6,27.3
+The Ordinary,Retinol 1% in Squalane,product,positive,word,3,weeks,4,18.2
+The Ordinary,Retinol 1% in Squalane,product,positive,word,4,months,4,18.2
+The Ordinary,Retinol 1% in Squalane,product,positive,word,5,irritation,4,18.2
+The Ordinary,Retinol 1% in Squalane,product,positive,word,6,brand,4,18.2
+The Ordinary,Retinol 1% in Squalane,product,positive,word,7,younger,3,13.6
+The Ordinary,Retinol 1% in Squalane,product,positive,word,8,highly,3,13.6
+The Ordinary,Retinol 1% in Squalane,product,positive,word,9,feels,3,13.6
+The Ordinary,Retinol 1% in Squalane,product,positive,word,10,fine,3,13.6
+The Ordinary,Retinol 1% in Squalane,product,positive,word,11,forehead,3,13.6
+The Ordinary,Retinol 1% in Squalane,product,positive,word,12,squalane,3,13.6
+The Ordinary,Retinol 1% in Squalane,product,positive,word,13,recommends,3,13.6
+The Ordinary,Retinol 1% in Squalane,product,positive,word,14,smooth,3,13.6
+The Ordinary,Retinol 1% in Squalane,product,positive,word,15,results,3,13.6
+The Ordinary,Retinol 1% in Squalane,product,positive,phrase,1,highly recommends,3,13.6
+The Ordinary,Retinol 1% in Squalane,product,positive,phrase,2,fine lines,3,13.6
+The Ordinary,Retinol 1% in Squalane,product,positive,phrase,3,completely transformed,2,9.1
+The Ordinary,Retinol 1% in Squalane,product,positive,phrase,4,big improvement,2,9.1
+The Ordinary,Retinol 1% in Squalane,product,negative,word,1,week,4,22.2
+The Ordinary,Retinol 1% in Squalane,product,negative,word,2,strong,4,22.2
+The Ordinary,Retinol 1% in Squalane,product,negative,word,3,oily,4,22.2
+The Ordinary,Retinol 1% in Squalane,product,negative,word,4,retinols,3,16.7
+The Ordinary,Retinol 1% in Squalane,product,negative,word,5,dry,3,16.7
+The Ordinary,Retinol 1% in Squalane,product,negative,word,6,feels,3,16.7
+The Ordinary,Retinol 1% in Squalane,product,negative,word,7,rancid,2,11.1
+The Ordinary,Retinol 1% in Squalane,product,negative,word,8,potent,2,11.1
+The Ordinary,Retinol 1% in Squalane,product,negative,word,9,sephora,2,11.1
+The Ordinary,Retinol 1% in Squalane,product,negative,word,10,smell,2,11.1
+The Ordinary,Retinol 1% in Squalane,product,negative,word,11,month,2,11.1
+The Ordinary,Retinol 1% in Squalane,product,negative,word,12,oil,2,11.1
+The Ordinary,Retinol 1% in Squalane,product,negative,word,13,greasy,2,11.1
+The Ordinary,Retinol 1% in Squalane,product,negative,word,14,irritation,2,11.1
+The Ordinary,Retinol 1% in Squalane,product,negative,word,15,eyes,2,11.1

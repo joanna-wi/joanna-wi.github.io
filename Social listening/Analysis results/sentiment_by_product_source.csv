@@ -1,0 +1,43 @@
+Brand,Official product name,source_group,negative_%,neutral_%,positive_%,n,mean_score,net_sentiment_pp,n_items_with_corrections
+CeraVe,Resurfacing Retinol Serum,Reviews,15.0,10.0,75.0,40,0.426,60.0,12
+CeraVe,Resurfacing Retinol Serum,Social,11.1,7.4,81.5,27,0.544,70.4,4
+CeraVe,Skin Renewing Day Cream,Reviews,40.0,5.0,55.0,40,0.121,15.0,12
+CeraVe,Skin Renewing Day Cream,Social,100.0,0.0,0.0,1,-0.407,-100.0,0
+CeraVe,Skin Renewing Retinol Serum,Reviews,17.5,5.0,77.5,40,0.413,60.0,12
+CeraVe,Skin Renewing Retinol Serum,Social,0.0,0.0,100.0,8,0.766,100.0,2
+La Roche-Posay,Redermic R Retinol Cream,Reviews,7.5,10.0,82.5,40,0.57,75.0,6
+La Roche-Posay,Retinol B3 Pure Retinol Serum,Reviews,7.7,2.6,89.7,39,0.626,82.0,7
+La Roche-Posay,Retinol B3 Pure Retinol Serum,Social,50.0,0.0,50.0,8,0.002,0.0,1
+Olay,Regenerist Retinol Starter Lotion,Reviews,5.0,5.0,90.0,40,0.582,85.0,8
+Olay,Regenerist Retinol Starter Lotion,Social,0.0,33.3,66.7,6,0.555,66.7,0
+Olay,Regenerist Retinol24 MAX Night Moisturizer,Reviews,12.5,5.0,82.5,40,0.547,70.0,11
+Olay,Regenerist Retinol24 MAX Night Moisturizer,Social,36.4,9.1,54.5,11,0.182,18.1,0
+Olay,Regenerist Retinol24 Night Moisturizer,Reviews,12.5,5.0,82.5,40,0.523,70.0,6
+Olay,Regenerist Retinol24 Night Moisturizer,Social,22.1,4.4,73.5,68,0.397,51.4,9
+Olay,Retinol24 MAX Night Smoothing Serum,Reviews,29.4,5.9,64.7,17,0.38,35.3,4
+Olay,Retinol24 MAX Night Smoothing Serum,Social,0.0,16.7,83.3,6,0.521,83.3,0
+RoC,Derm Correxion Contour Cream,Reviews,36.0,4.0,60.0,25,0.136,24.0,8
+RoC,Derm Correxion Contour Cream,Social,0.0,0.0,100.0,2,0.976,100.0,0
+RoC,Derm Correxion Fill + Treat Serum,Reviews,25.7,11.4,62.9,35,0.258,37.2,6
+RoC,Derm Correxion Fill + Treat Serum,Social,0.0,9.1,90.9,11,0.692,90.9,2
+RoC,Derm Correxion Firming Serum Stick,Reviews,27.5,2.5,70.0,40,0.394,42.5,10
+RoC,Derm Correxion Firming Serum Stick,Social,16.7,1.9,81.5,54,0.612,64.8,2
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,Reviews,24.0,4.0,72.0,25,0.302,48.0,6
+RoC,Retinol Correxion Deep Wrinkle Filler,Reviews,47.8,8.7,43.5,23,0.074,-4.3,10
+RoC,Retinol Correxion Deep Wrinkle Night Cream,Reviews,25.0,2.5,72.5,40,0.349,47.5,15
+RoC,Retinol Correxion Deep Wrinkle Night Cream,Social,0.0,0.0,100.0,3,0.647,100.0,1
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,Reviews,15.0,2.5,82.5,40,0.529,67.5,9
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,Social,18.8,6.2,75.0,16,0.509,56.2,2
+RoC,Retinol Correxion Deep Wrinkle Serum,Reviews,45.0,15.0,40.0,40,0.003,-5.0,11
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,Reviews,29.0,6.5,64.5,31,0.263,35.5,15
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,Reviews,10.0,2.5,87.5,40,0.577,77.5,12
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,Social,0.0,0.0,100.0,2,0.656,100.0,0
+RoC,Retinol Correxion Line Smoothing Triple Serum,Reviews,17.5,5.0,77.5,40,0.428,60.0,6
+RoC,Retinol Correxion Line Smoothing Triple Serum,Social,0.0,0.0,100.0,25,0.832,100.0,1
+The Ordinary,Retinol 0.2% in Squalane,Reviews,35.7,7.1,57.1,14,0.141,21.4,4
+The Ordinary,Retinol 0.3% Emulsion,Reviews,0.0,0.0,100.0,32,0.638,100.0,8
+The Ordinary,Retinol 0.3% Emulsion,Social,8.3,8.3,83.3,12,0.651,75.0,0
+The Ordinary,Retinol 0.5% in Squalane,Reviews,21.2,3.0,75.8,33,0.458,54.6,12
+The Ordinary,Retinol 0.5% in Squalane,Social,0.0,0.0,100.0,2,0.364,100.0,1
+The Ordinary,Retinol 1% in Squalane,Reviews,42.5,7.5,50.0,40,0.066,7.5,8
+The Ordinary,Retinol 1% in Squalane,Social,33.3,0.0,66.7,3,0.354,33.4,0

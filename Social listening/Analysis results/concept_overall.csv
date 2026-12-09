@@ -1,0 +1,10 @@
+concept,negative_%,neutral_%,positive_%,n_items,mean_score,net_pp,n_corrected
+authenticity,100.0,0.0,0.0,15,-0.749,-100.0,4
+efficacy,14.4,4.9,80.7,529,0.503,66.3,76
+formula_change,57.1,14.3,28.6,21,-0.134,-28.5,7
+hydration,4.3,8.6,87.2,187,0.567,82.9,13
+irritation,38.1,5.6,56.3,252,0.029,18.2,37
+packaging,27.6,15.3,57.1,98,0.23,29.5,24
+price_value,24.1,7.4,68.5,108,0.383,44.4,16
+scent,29.7,1.0,69.3,101,0.152,39.6,5
+texture_feel,16.7,2.3,81.0,221,0.292,64.3,36

@@ -1,0 +1,31 @@
+Brand,Platform,negative_%,neutral_%,positive_%,n,mean_score,net_sentiment_pp,n_items_with_corrections
+CeraVe,Amazon,35.0,3.3,61.7,60,0.202,26.7,14
+CeraVe,Brand website,13.3,10.0,76.7,60,0.438,63.4,22
+CeraVe,Instagram,0.0,0.0,100.0,12,0.77,100.0,1
+CeraVe,TikTok,15.8,5.3,78.9,19,0.518,63.1,3
+CeraVe,YouTube,16.7,16.7,66.7,6,0.439,50.0,1
+La Roche-Posay,Amazon,7.7,12.8,79.5,39,0.578,71.8,6
+La Roche-Posay,Brand website,7.5,0.0,92.5,40,0.617,85.0,7
+La Roche-Posay,Facebook,0.0,0.0,100.0,1,0.964,100.0,0
+La Roche-Posay,Instagram,50.0,0.0,50.0,4,-0.03,0.0,0
+La Roche-Posay,TikTok,0.0,0.0,100.0,1,0.608,100.0,0
+La Roche-Posay,YouTube,100.0,0.0,0.0,2,-0.72,-100.0,1
+Olay,Amazon,22.1,5.2,72.7,77,0.389,50.6,16
+Olay,Brand website,0.0,5.0,95.0,60,0.709,95.0,13
+Olay,Facebook,30.0,0.0,70.0,10,0.238,40.0,0
+Olay,Instagram,8.1,10.8,81.1,37,0.649,73.0,3
+Olay,TikTok,25.0,8.3,66.7,36,0.321,41.7,2
+Olay,YouTube,30.0,5.0,65.0,20,0.241,35.0,5
+RoC,Amazon,28.8,6.4,64.8,219,0.284,36.0,56
+RoC,Brand website,23.1,5.0,71.9,160,0.368,48.8,52
+RoC,Facebook,8.0,4.0,88.0,25,0.761,80.0,0
+RoC,Instagram,0.0,2.0,98.0,51,0.835,98.0,3
+RoC,TikTok,30.3,3.0,66.7,33,0.324,36.4,4
+RoC,X,0.0,0.0,100.0,1,0.578,100.0,0
+RoC,YouTube,0.0,0.0,100.0,3,0.647,100.0,1
+The Ordinary,Amazon,21.2,3.8,75.0,52,0.379,53.8,14
+The Ordinary,Brand website,26.9,4.5,68.7,67,0.304,41.8,18
+The Ordinary,Facebook,0.0,20.0,80.0,5,0.579,80.0,0
+The Ordinary,Instagram,33.3,0.0,66.7,6,0.428,33.4,1
+The Ordinary,TikTok,0.0,0.0,100.0,5,0.83,100.0,0
+The Ordinary,YouTube,0.0,0.0,100.0,2,0.48,100.0,0

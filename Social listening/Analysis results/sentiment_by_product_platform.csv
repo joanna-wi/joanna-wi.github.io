@@ -1,0 +1,88 @@
+Brand,Official product name,Platform,negative_%,neutral_%,positive_%,n,mean_score,net_sentiment_pp,n_items_with_corrections
+CeraVe,Resurfacing Retinol Serum,Amazon,25.0,5.0,70.0,20,0.332,45.0,6
+CeraVe,Resurfacing Retinol Serum,Brand website,5.0,15.0,80.0,20,0.521,75.0,6
+CeraVe,Resurfacing Retinol Serum,Instagram,0.0,0.0,100.0,3,0.615,100.0,0
+CeraVe,Resurfacing Retinol Serum,TikTok,15.8,5.3,78.9,19,0.518,63.1,3
+CeraVe,Resurfacing Retinol Serum,YouTube,0.0,20.0,80.0,5,0.601,80.0,1
+CeraVe,Skin Renewing Day Cream,Amazon,50.0,5.0,45.0,20,-0.009,-5.0,3
+CeraVe,Skin Renewing Day Cream,Brand website,30.0,5.0,65.0,20,0.25,35.0,9
+CeraVe,Skin Renewing Day Cream,YouTube,100.0,0.0,0.0,1,-0.407,-100.0,0
+CeraVe,Skin Renewing Retinol Serum,Amazon,30.0,0.0,70.0,20,0.282,40.0,5
+CeraVe,Skin Renewing Retinol Serum,Brand website,5.0,10.0,85.0,20,0.544,80.0,7
+CeraVe,Skin Renewing Retinol Serum,Instagram,0.0,0.0,100.0,6,0.838,100.0,1
+CeraVe,Skin Renewing Retinol Serum,YouTube,0.0,0.0,100.0,2,0.55,100.0,1
+La Roche-Posay,Redermic R Retinol Cream,Amazon,0.0,20.0,80.0,20,0.624,80.0,2
+La Roche-Posay,Redermic R Retinol Cream,Brand website,15.0,0.0,85.0,20,0.515,70.0,4
+La Roche-Posay,Retinol B3 Pure Retinol Serum,Amazon,15.8,5.3,78.9,19,0.529,63.1,4
+La Roche-Posay,Retinol B3 Pure Retinol Serum,Brand website,0.0,0.0,100.0,20,0.719,100.0,3
+La Roche-Posay,Retinol B3 Pure Retinol Serum,Facebook,0.0,0.0,100.0,1,0.964,100.0,0
+La Roche-Posay,Retinol B3 Pure Retinol Serum,Instagram,50.0,0.0,50.0,4,-0.03,0.0,0
+La Roche-Posay,Retinol B3 Pure Retinol Serum,TikTok,0.0,0.0,100.0,1,0.608,100.0,0
+La Roche-Posay,Retinol B3 Pure Retinol Serum,YouTube,100.0,0.0,0.0,2,-0.72,-100.0,1
+Olay,Regenerist Retinol Starter Lotion,Amazon,10.0,5.0,85.0,20,0.502,75.0,4
+Olay,Regenerist Retinol Starter Lotion,Brand website,0.0,5.0,95.0,20,0.662,95.0,4
+Olay,Regenerist Retinol Starter Lotion,Instagram,0.0,50.0,50.0,2,0.587,50.0,0
+Olay,Regenerist Retinol Starter Lotion,TikTok,0.0,25.0,75.0,4,0.539,75.0,0
+Olay,Regenerist Retinol24 MAX Night Moisturizer,Amazon,25.0,5.0,70.0,20,0.345,45.0,5
+Olay,Regenerist Retinol24 MAX Night Moisturizer,Brand website,0.0,5.0,95.0,20,0.749,95.0,6
+Olay,Regenerist Retinol24 MAX Night Moisturizer,Instagram,0.0,0.0,100.0,5,0.751,100.0,0
+Olay,Regenerist Retinol24 MAX Night Moisturizer,TikTok,66.7,16.7,16.7,6,-0.292,-50.0,0
+Olay,Regenerist Retinol24 Night Moisturizer,Amazon,25.0,5.0,70.0,20,0.329,45.0,3
+Olay,Regenerist Retinol24 Night Moisturizer,Brand website,0.0,5.0,95.0,20,0.717,95.0,3
+Olay,Regenerist Retinol24 Night Moisturizer,Facebook,30.0,0.0,70.0,10,0.238,40.0,0
+Olay,Regenerist Retinol24 Night Moisturizer,Instagram,5.6,11.1,83.3,18,0.654,77.7,2
+Olay,Regenerist Retinol24 Night Moisturizer,TikTok,25.0,0.0,75.0,20,0.402,50.0,2
+Olay,Regenerist Retinol24 Night Moisturizer,YouTube,30.0,5.0,65.0,20,0.241,35.0,5
+Olay,Retinol24 MAX Night Smoothing Serum,Amazon,29.4,5.9,64.7,17,0.38,35.3,4
+Olay,Retinol24 MAX Night Smoothing Serum,TikTok,0.0,16.7,83.3,6,0.521,83.3,0
+RoC,Derm Correxion Contour Cream,Amazon,30.0,5.0,65.0,20,0.19,35.0,7
+RoC,Derm Correxion Contour Cream,Brand website,60.0,0.0,40.0,5,-0.077,-20.0,1
+RoC,Derm Correxion Contour Cream,Instagram,0.0,0.0,100.0,2,0.976,100.0,0
+RoC,Derm Correxion Fill + Treat Serum,Amazon,35.0,20.0,45.0,20,0.118,10.0,2
+RoC,Derm Correxion Fill + Treat Serum,Brand website,13.3,0.0,86.7,15,0.445,73.4,4
+RoC,Derm Correxion Fill + Treat Serum,Facebook,0.0,50.0,50.0,2,0.56,50.0,0
+RoC,Derm Correxion Fill + Treat Serum,Instagram,0.0,0.0,100.0,5,0.841,100.0,1
+RoC,Derm Correxion Fill + Treat Serum,TikTok,0.0,0.0,100.0,4,0.574,100.0,1
+RoC,Derm Correxion Firming Serum Stick,Amazon,35.0,0.0,65.0,20,0.321,30.0,4
+RoC,Derm Correxion Firming Serum Stick,Brand website,20.0,5.0,75.0,20,0.467,55.0,6
+RoC,Derm Correxion Firming Serum Stick,Facebook,13.3,0.0,86.7,15,0.756,73.4,0
+RoC,Derm Correxion Firming Serum Stick,Instagram,0.0,5.0,95.0,20,0.813,95.0,1
+RoC,Derm Correxion Firming Serum Stick,TikTok,36.8,0.0,63.2,19,0.286,26.4,1
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,Amazon,31.6,5.3,63.2,19,0.155,31.6,5
+RoC,Retinol Correxion Deep Wrinkle Daily Moisturizer SPF 30,Brand website,0.0,0.0,100.0,6,0.768,100.0,1
+RoC,Retinol Correxion Deep Wrinkle Filler,Amazon,40.0,10.0,50.0,20,0.16,10.0,8
+RoC,Retinol Correxion Deep Wrinkle Filler,Brand website,100.0,0.0,0.0,3,-0.505,-100.0,2
+RoC,Retinol Correxion Deep Wrinkle Night Cream,Amazon,30.0,0.0,70.0,20,0.313,40.0,5
+RoC,Retinol Correxion Deep Wrinkle Night Cream,Brand website,20.0,5.0,75.0,20,0.385,55.0,10
+RoC,Retinol Correxion Deep Wrinkle Night Cream,YouTube,0.0,0.0,100.0,3,0.647,100.0,1
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,Amazon,20.0,0.0,80.0,20,0.483,60.0,7
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,Brand website,10.0,5.0,85.0,20,0.574,75.0,2
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,Facebook,0.0,0.0,100.0,8,0.822,100.0,0
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,Instagram,0.0,0.0,100.0,2,0.972,100.0,0
+RoC,Retinol Correxion Deep Wrinkle Rich Cream,TikTok,50.0,16.7,33.3,6,-0.063,-16.7,2
+RoC,Retinol Correxion Deep Wrinkle Serum,Amazon,30.0,20.0,50.0,20,0.138,20.0,3
+RoC,Retinol Correxion Deep Wrinkle Serum,Brand website,60.0,10.0,30.0,20,-0.131,-30.0,8
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,Amazon,35.0,10.0,55.0,20,0.18,20.0,8
+RoC,Retinol Correxion Line Smoothing Max Hydration Cream,Brand website,18.2,0.0,81.8,11,0.414,63.6,7
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,Amazon,10.0,0.0,90.0,20,0.648,80.0,5
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,Brand website,10.0,5.0,85.0,20,0.505,75.0,7
+RoC,Retinol Correxion Line Smoothing Night Serum Capsules,Instagram,0.0,0.0,100.0,2,0.656,100.0,0
+RoC,Retinol Correxion Line Smoothing Triple Serum,Amazon,20.0,0.0,80.0,20,0.407,60.0,2
+RoC,Retinol Correxion Line Smoothing Triple Serum,Brand website,15.0,10.0,75.0,20,0.45,60.0,4
+RoC,Retinol Correxion Line Smoothing Triple Serum,Instagram,0.0,0.0,100.0,20,0.845,100.0,1
+RoC,Retinol Correxion Line Smoothing Triple Serum,TikTok,0.0,0.0,100.0,4,0.832,100.0,0
+RoC,Retinol Correxion Line Smoothing Triple Serum,X,0.0,0.0,100.0,1,0.578,100.0,0
+The Ordinary,Retinol 0.2% in Squalane,Brand website,35.7,7.1,57.1,14,0.141,21.4,4
+The Ordinary,Retinol 0.3% Emulsion,Amazon,0.0,0.0,100.0,12,0.514,100.0,5
+The Ordinary,Retinol 0.3% Emulsion,Brand website,0.0,0.0,100.0,20,0.712,100.0,3
+The Ordinary,Retinol 0.3% Emulsion,Facebook,0.0,20.0,80.0,5,0.579,80.0,0
+The Ordinary,Retinol 0.3% Emulsion,Instagram,50.0,0.0,50.0,2,0.386,0.0,0
+The Ordinary,Retinol 0.3% Emulsion,TikTok,0.0,0.0,100.0,5,0.83,100.0,0
+The Ordinary,Retinol 0.5% in Squalane,Amazon,10.0,5.0,85.0,20,0.621,75.0,5
+The Ordinary,Retinol 0.5% in Squalane,Brand website,38.5,0.0,61.5,13,0.207,23.0,7
+The Ordinary,Retinol 0.5% in Squalane,Instagram,0.0,0.0,100.0,1,0.699,100.0,1
+The Ordinary,Retinol 0.5% in Squalane,YouTube,0.0,0.0,100.0,1,0.03,100.0,0
+The Ordinary,Retinol 1% in Squalane,Amazon,45.0,5.0,50.0,20,0.057,5.0,4
+The Ordinary,Retinol 1% in Squalane,Brand website,40.0,10.0,50.0,20,0.074,10.0,4
+The Ordinary,Retinol 1% in Squalane,Instagram,50.0,0.0,50.0,2,0.066,0.0,0
+The Ordinary,Retinol 1% in Squalane,YouTube,0.0,0.0,100.0,1,0.929,100.0,0
