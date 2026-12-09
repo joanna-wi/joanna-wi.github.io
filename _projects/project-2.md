@@ -11,7 +11,7 @@ image: yt-1.jpg
 
 <div style="text-align: justify;" markdown="1">
   
-A group of researchers at City College of New York conducted a series of experiments investigating <strong style="color:#90b4e1;">behavioural and physiological reactions to educational videos</strong> (<a href="https://www.nature.com/articles/s41597-026-07215-1" target="_blank" rel="noopener noreferrer">(Madsen et al., 2026)</a>). The preprocessed data was subsequently shared online (<a href="https://bbbd.pythonanywhere.com/" target="_blank" rel="noopener noreferrer">The Brain, Body, and Behaviour Dataset</a>). 
+A group of researchers at City College of New York conducted a series of experiments investigating <strong style="color:#90b4e1;">behavioural and physiological reactions to educational videos</strong> (<a href="https://www.nature.com/articles/s41597-026-07215-1" target="_blank" rel="noopener noreferrer">Madsen et al., 2026</a>). The preprocessed data were subsequently shared online (<a href="https://bbbd.pythonanywhere.com/" target="_blank" rel="noopener noreferrer">The Brain, Body, and Behaviour Dataset</a>). 
 
 
 In my case study, I analysed the data from Experiment 3, wherein respondents <strong style="color:#90b4e1;">watched six videos divided into three presentation styles</strong> (Presenter and Animation, Writing Hand and Animation, Presenter and Glassboard). Afterwards, participants rated each video on three scales (Educational, Engaging, Enjoyable) and completed a quiz testing their newly acquired knowledge. My objective was to turn the captured observations into <strong style="color:#90b4e1;">guidance for developing educational content that appeals to viewers and facilitates learning</strong>.
