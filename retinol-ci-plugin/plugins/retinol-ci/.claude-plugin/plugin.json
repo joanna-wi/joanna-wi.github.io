@@ -1,0 +1,9 @@
+{
+  "name": "retinol-ci",
+  "version": "1.0.0",
+  "description": "Competitive intelligence skills for five US retinol skincare brands (CeraVe, La Roche-Posay, Olay, RoC, The Ordinary): prices, product and brand profiles, brand websites, marketing activity, social media and social listening.",
+  "author": { "name": "Joanna Wilkosz" },
+  "homepage": "https://github.com/joanna-wi/joanna-wi.github.io",
+  "repository": "https://github.com/joanna-wi/joanna-wi.github.io",
+  "keywords": ["retinol", "skincare", "competitive-intelligence", "market-research"]
+}
