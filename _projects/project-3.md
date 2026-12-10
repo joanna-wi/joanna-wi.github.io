@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Educational Content Preferences Case Study
-image: yt-1.jpg
+title:  Retinol Market Competitive Intelligence Case Study
+image: retinol-1.jpg
 ---
 <style>
 .project-list { padding-left: 1.2em; margin: 0.5em 0; }
@@ -14,7 +14,7 @@ image: yt-1.jpg
 How do leading brands differentiate in a market where every competitor promises younger-looking skin? With <strong style="color:#90b4e1;">ageing prevention</strong> now among the <strong style="color:#90b4e1;">main drivers of skincare purchases</strong>, this question becomes increasingly relevant for the beauty industry. 
 
 
-My project addresses it through a <strong style="color:#90b4e1;">competitive intelligence analysis</strong> of the current <strong style="color:#90b4e1;">US facial retinol market</strong>. The focus falls on <strong style="color:#90b4e1;">five leading brands with distinct business models</strong>: CeraVe and La Roche-Posay (dermocosmetic), Olay and RoC (heritage anti-ageing) and The Ordinary (ingredient-led value). 
+My project addresses it through a <strong style="color:#90b4e1;">competitive intelligence analysis</strong> of the current <strong style="color:#90b4e1;">US facial retinol market</strong>. The focus falls on <strong style="color:#90b4e1;">five leading brands with distinct business models</strong>: <strong style="color:#90b4e1;">CeraVe</strong> and <strong style="color:#90b4e1;">La Roche-Posay</strong> (dermocosmetic), <strong style="color:#90b4e1;">Olay</strong> and <strong style="color:#90b4e1;">RoC</strong> (heritage anti-ageing) and <strong style="color:#90b4e1;">The Ordinary</strong> (ingredient-led value). 
 The underlying dataset combines manual research with an agentic AI workflow designed to monitor the market as it evolves (tools are available in the "Methods and Sources" file).
   
 
