@@ -18,8 +18,8 @@ Runs in Claude only (claude.ai / desktop app) with Claude in Chrome. Expect 1–
 The skill uses two scripts: `scripts/build_workbook.py` and `scripts/compare.py`.
 - If they are bundled next to this file, copy them into the working directory.
 - Otherwise download them:
-  `https://raw.githubusercontent.com/joanna-wi/joanna-wi.github.io/Project-3/skills/retinol-marketing-activity/scripts/build_workbook.py`
-  `https://raw.githubusercontent.com/joanna-wi/joanna-wi.github.io/Project-3/skills/retinol-marketing-activity/scripts/compare.py`
+  `https://raw.githubusercontent.com/joanna-wi/joanna-wi.github.io/Project-3/plugins/retinol-ci/skills/marketing-activity/scripts/build_workbook.py`
+  `https://raw.githubusercontent.com/joanna-wi/joanna-wi.github.io/Project-3/plugins/retinol-ci/skills/marketing-activity/scripts/compare.py`
 Python with openpyxl is required (preinstalled in Claude's workspace).
 
 Create a run folder `run/` and keep `progress_notes.md` there. Update it after every account or source group, so an interrupted run can resume.
