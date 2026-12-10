@@ -22,13 +22,6 @@ image: retinol.jpg
 }
 </style>
 
-<div class="tags">
-  <span class="tag">AI automation</span>
-  <span class="tag">Python</span>
-  <span class="tag">Excel</span>
-  <span class="tag">PowerPoint</span>
-</div>
-
 <div style="text-align: justify;" markdown="1">
 
 How do leading brands differentiate in a market where every competitor promises younger-looking skin? With <strong style="color:#90b4e1;">ageing prevention</strong> now among the <strong style="color:#90b4e1;">main drivers of skincare purchases</strong>, this question becomes increasingly relevant for the beauty industry. 
@@ -49,6 +42,13 @@ The underlying dataset combines manual research with an agentic AI workflow desi
   <li>Social media activity and engagement (owned and earned)</li>
   <li>Consumer sentiment</li>
 </ul>
+
+<div class="tags">
+  <span class="tag">AI automation</span>
+  <span class="tag">Python</span>
+  <span class="tag">Excel</span>
+  <span class="tag">PowerPoint</span>
+</div>
 
 
 <div class="project-links" markdown="1">
