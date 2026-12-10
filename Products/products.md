@@ -1,6 +1,6 @@
-La Roche-Posay - Retinol B3 Pure Retinol Serum — L’Oréal
-La Roche-Posay - Redermic R Retinol Cream — L’Oréal
-The Ordinary - Retinol 0.2% in Squalane — The Estée Lauder Companies
+La Roche-Posay - Retinol B3 Pure Retinol Serum — L’Oréal/
+La Roche-Posay - Redermic R Retinol Cream — L’Oréal/
+The Ordinary - Retinol 0.2% in Squalane — The Estée Lauder Companies/
 The Ordinary - Retinol 0.3% Emulsion — The Estée Lauder Companies
 The Ordinary - Retinol 0.5% in Squalane — The Estée Lauder Companies
 The Ordinary - Retinol 1% in Squalane — The Estée Lauder Companies
