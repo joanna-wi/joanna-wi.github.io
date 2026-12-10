@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  Retinol Market Competitive Intelligence Case Study
+title:  Retinol Competitive Intelligence Case Study
 image: retinol-1.jpg
 ---
 <style>
