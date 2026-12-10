@@ -7,6 +7,19 @@ image: ecommerce-1.jpg
 .project-list { padding-left: 1.2em; margin: 0.5em 0; }
 .project-list li { margin: 0; padding: 0; line-height: 1.5; }
 .project-links a { color: #90b4e1; }
+.tags { display: flex; flex-wrap: wrap; gap: 0.4em; margin: 0 0 1.2em 0; }
+.tag {
+  display: inline-block;
+  background: transparent;
+  border: 1px solid #90b4e1;
+  color: #90b4e1;
+  font-weight: bold;
+  font-family: inherit;
+  font-size: 0.8em;
+  line-height: 1.4;
+  padding: 0.15em 0.6em;
+  border-radius: 0px;
+}
 </style>
 
 <div style="text-align: justify;" markdown="1">
