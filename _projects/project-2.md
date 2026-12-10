@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Educational Content Preferences Case Study
-image: youtube.jpg
+image: youtube-1.jpg
 ---
 <style>
 .project-list { padding-left: 1.2em; margin: 0.5em 0; }
