@@ -16,6 +16,10 @@ permalink: /
 
 
 <section id="projects">
+<style>
+.project-card img { filter: grayscale(100%); transition: filter 0.3s; }
+.project-card:hover img { filter: grayscale(0%); }
+</style>
   <h2>Projects</h2>
 <div class="project-list">
 {% for project in site.projects %}
