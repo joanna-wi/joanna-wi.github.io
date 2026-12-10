@@ -48,3 +48,11 @@ My project approaches this material from the perspective of the end of the datas
 <a href="https://github.com/joanna-wi/joanna-wi.github.io/blob/Project-1/Project%201%20-%20Dashboard.pbix" target="_blank" rel="noopener noreferrer">Download PowerBI Dashboard from GitHub (.pbix)</a><br>
 <a href="https://joanna-wi.github.io/Project-1/Methods%20and%20sources.pdf" target="_blank" rel="noopener noreferrer">Methods &amp; Sources (.pdf)</a>
 </div>
+
+
+<div class="tags">
+  <span class="tag">Power BI</span>
+  <span class="tag">Python</span>
+  <span class="tag">Excel</span>
+  <span class="tag">PowerPoint</span>
+</div>
