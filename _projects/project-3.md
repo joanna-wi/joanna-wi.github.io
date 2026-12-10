@@ -10,13 +10,13 @@ image: retinol.jpg
 .tags { display: flex; flex-wrap: wrap; gap: 0.4em; margin: 0 0 1.2em 0; }
 .tag {
   display: inline-block;
-  background: #90b4e1;
+  background: #7aa3d8;
   color: #fff;
   font-family: inherit;
   font-size: 0.8em;
   line-height: 1.4;
   padding: 0.15em 0.6em;
-  border-radius: 3px;
+  border-radius: 0px;
 }
 </style>
 
