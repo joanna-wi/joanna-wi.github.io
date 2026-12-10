@@ -17,7 +17,7 @@ permalink: /
 
 <section id="projects">
 <style>
-.project-card img { filter: brightness(60%); transition: filter 0.3s; }
+.project-card img { filter: brightness(70%); transition: filter 0.3s; }
 .project-card:hover img { filter: brightness(100%); }
 </style>
   <h2>Projects</h2>
