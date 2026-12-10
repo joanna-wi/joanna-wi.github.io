@@ -43,6 +43,13 @@ The underlying dataset combines manual research with an agentic AI workflow desi
   <li>Consumer sentiment</li>
 </ul>
 
+
+<div class="project-links" markdown="1">
+<a href="https://joanna-wi.github.io/Project-3/Retinol%20CI%20Presentation.pdf" target="_blank" rel="noopener noreferrer">View Report (.pdf)</a><br>
+<a href="https://joanna-wi.github.io/Project-3/Methods%20and%20Sources.pdf" target="_blank" rel="noopener noreferrer">Methods &amp; Sources (.pdf)</a>
+</div>
+
+
 <div class="tags">
   <span class="tag">AI automation</span>
   <span class="tag">Python</span>
@@ -50,8 +57,3 @@ The underlying dataset combines manual research with an agentic AI workflow desi
   <span class="tag">PowerPoint</span>
 </div>
 
-
-<div class="project-links" markdown="1">
-<a href="https://joanna-wi.github.io/Project-3/Retinol%20CI%20Presentation.pdf" target="_blank" rel="noopener noreferrer">View Report (.pdf)</a><br>
-<a href="https://joanna-wi.github.io/Project-3/Methods%20and%20Sources.pdf" target="_blank" rel="noopener noreferrer">Methods &amp; Sources (.pdf)</a>
-</div>
