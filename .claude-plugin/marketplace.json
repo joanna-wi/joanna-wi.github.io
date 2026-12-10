@@ -1,0 +1,12 @@
+{
+  "name": "joanna-wi-plugins",
+  "owner": { "name": "Joanna Wilkosz" },
+  "plugins": [
+    {
+      "name": "retinol-ci",
+      "source": "./plugins/retinol-ci",
+      "description": "Competitive intelligence skills for five US retinol skincare brands.",
+      "version": "1.0.0"
+    }
+  ]
+}
