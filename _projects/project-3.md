@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  Retinol Competitive Intelligence Case Study
-image: retinol-1.jpg
+image: retinol.jpg
 ---
 <style>
 .project-list { padding-left: 1.2em; margin: 0.5em 0; }
