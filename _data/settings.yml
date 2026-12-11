@@ -8,7 +8,7 @@ google-ID: ''
 
 menu:
 - {name: 'Projects',  url: '#projects'}
-- {name: 'CV', url: '#cv'}
+- {name: 'Experience', url: '#experience'}
 - {name: 'Contact',       url: '#contact'}
 
 
