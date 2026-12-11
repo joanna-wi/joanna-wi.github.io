@@ -36,7 +36,7 @@ permalink: /
 
 <section id="cv">
   <h2>CV</h2>
-<a href="{{ site.baseurl }}/assets/img/Joanna%20Wilkosz%20-%20CV.pdf" target="_blank" rel="noopener noreferrer">View my CV (.pdf)</a>
+[<a href="{{ site.baseurl }}/assets/img/Joanna%20Wilkosz%20-%20CV.pdf" target="_blank" rel="noopener noreferrer">View my CV (.pdf)</a>]: #
 
 <div style="height:3rem;"></div>
 
