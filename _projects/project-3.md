@@ -37,6 +37,7 @@ The underlying dataset combines manual research with an agentic AI workflow desi
   <li>Brand ownership, portfolio, and financial performance</li>
   <li>Product formulation</li>
   <li>Clinical evidence</li>
+  <li>Pricing and distribution</li>
   <li>Loyalty programmes and discounts</li>
   <li>Website design</li>
   <li>Social media activity and engagement (owned and earned)</li>
