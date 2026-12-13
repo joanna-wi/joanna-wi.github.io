@@ -77,8 +77,7 @@ h1, h2, h3, h4, h5, h6,
 .contact-list li::before { content:none !important; }
 .contact-list i { flex:0 0 2rem; text-align:center; margin-right:.75rem; }
 
-html { scroll-behavior:smooth; }
+
+html { scroll-behavior:smooth; scroll-snap-type:y proximity; }
 [id] { scroll-margin-top:70px; }
-section[id] { display:none; min-height:100vh; padding-bottom:25rem; }
-section[id].active { display:block; animation:fadein .4s; }
-@keyframes fadein { from { opacity:0; } to { opacity:1; } }
+section[id] { min-height:100vh; padding-bottom:4rem; scroll-snap-align:start; }
